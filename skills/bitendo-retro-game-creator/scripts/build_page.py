@@ -142,7 +142,7 @@ def build(directory):
         raise ValueError("iconGrid 应为原生图标每边的格数")
     fields = {
         "icon_grid": str(grid) if grid else "",
-        "brand_logo": brand_uri("bitendo-bitboy.svg"),
+        "brand_logo": brand_uri("bitendo-white.svg"),
         "brand_icon": brand_uri("symbol-white.svg"),
     }
     for key in ("title", "description", "action"):

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://bitendo.online"><img src="skills/bitendo-retro-game-creator/assets/brand/bitendo-bitboy.svg" width="320" alt="Bitendo"></a>
+  <a href="https://bitendo.online"><img src="skills/bitendo-retro-game-creator/assets/brand/bitendo-white.svg" width="320" alt="Bitendo"></a>
 </p>
 
 # Bitendo-Retro Game Creator
