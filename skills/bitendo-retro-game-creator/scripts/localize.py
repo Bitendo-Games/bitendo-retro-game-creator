@@ -1,6 +1,7 @@
 """Create independent language editions outside the source project."""
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -9,7 +10,7 @@ from tempfile import TemporaryDirectory
 from html import escape
 
 from build_page import asset, build
-from pack import pack
+from pack import MIB, clean_png, pack
 
 EN = {
     "作品简介": "About",
@@ -180,7 +181,36 @@ def edition(source, target, lang, record, languages):
         file.write_text(text, encoding="utf8")
 
 
-def run(source, destination):
+def review_sheet(output, records):
+    """Keep the public copy and artwork together, outside the game archives."""
+    def cell(text):
+        return escape(str(text)).replace("|", "&#124;").replace("\n", "<br>")
+
+    rows = ["# 发行文案与封面 · Release copy and covers", ""]
+    rows.append("| | " + " | ".join(records) + " |")
+    rows.append("| --- |" + " --- |" * len(records))
+    rows.append("| 封面 · Cover | " + " | ".join(
+        f"![{lang}]({lang}/cover.png)" for lang in records
+    ) + " |")
+    for field, label in (("title", "标题 · Title"), ("teaser", "推荐 · Pitch"),
+                         ("description", "简介 · About"), ("tags", "标签 · Tags"),
+                         ("controls", "操作 · Controls"), ("action", "按钮 · Action")):
+        values = []
+        for record in records.values():
+            value = record.get(field, "")
+            if isinstance(value, dict):
+                value = " / ".join(f"{k} — {v}" for k, v in value.items())
+            elif isinstance(value, list):
+                value = " · ".join(value)
+            values.append(cell(value))
+        rows.append(f"| {label} | " + " | ".join(values) + " |")
+    rows.append("| 预览 · Preview | " + " | ".join(
+        f"[{lang}]({lang}/showcase.html)" for lang in records
+    ) + " |")
+    (output / "RELEASE.md").write_text("\n".join(rows) + "\n", encoding="utf8")
+
+
+def run(source, destination, languages=("zh-CN", "en")):
     records = json.loads((source / "locales.json").read_text(encoding="utf8"))
     if (
         not isinstance(records, dict)
@@ -192,9 +222,27 @@ def run(source, destination):
         raise ValueError("Use language codes such as zh-CN, en or ja")
     if destination.exists():
         raise FileExistsError(destination)
+    missing = set(languages) - records.keys()
+    if missing:
+        raise ValueError("Missing editions: " + ", ".join(sorted(missing)))
+    covers = {}
+    for lang, record in records.items():
+        if not isinstance(record, dict):
+            raise ValueError(f"{lang}: expected a locale object")
+        name = record.get("cover")
+        asset(source, name)
+        path = source / name
+        if path.stat().st_size > MIB:
+            raise ValueError(f"{lang}: cover exceeds 1 MiB")
+        # Decode and normalize for comparison only. Keep the original file untouched.
+        digest = hashlib.sha256(clean_png(path.read_bytes(), 1)).digest()
+        if digest in covers:
+            raise ValueError(f"{lang} and {covers[digest]} need independently illustrated covers")
+        covers[digest] = lang
     with TemporaryDirectory(dir=destination.parent) as temp:
         for lang, record in records.items():
             edition(source, Path(temp) / lang, lang, record, records)
+        review_sheet(Path(temp), records)
         Path(temp).rename(destination)
 
 
@@ -202,5 +250,7 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("source", type=Path)
     cli.add_argument("destination", type=Path)
+    cli.add_argument("--languages", nargs="+", default=["zh-CN", "en"],
+                     help="Required locale keys, default zh-CN en")
     args = cli.parse_args()
-    run(args.source, args.destination)
+    run(args.source, args.destination, args.languages)

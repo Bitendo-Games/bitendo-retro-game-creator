@@ -1,9 +1,9 @@
 interface:
   display_name: "Bitendo-Retro Game Creator"
-  short_description: "Build and localize indie games · MCP uploads in testing"
+  short_description: "Bilingual games & original covers · MCP uploads in testing"
   icon_small: "./assets/brand/symbol-white.svg"
   icon_large: "./assets/brand/icon.png"
   brand_color: "#FF6B00"
-  default_prompt: "用 $bitendo-retro-game-creator 和我一起做一款原创复古游戏，先做出一局能玩的版本，再验证 BitBoy 移植。"
+  default_prompt: "用 $bitendo-retro-game-creator 和我一起做一款原创复古游戏，先做出一局能玩的版本，再验证 BitBoy 移植，交付中英文案和两张独立生成的封面。"
 policy:
   allow_implicit_invocation: true

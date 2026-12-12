@@ -10,6 +10,8 @@
 
 ## 本地构建
 
+新游戏先按[多语言交付](localization.md)准备中英文案和独立封面，用 scripts/localize.py 一次构建两个版本。以下命令用于单个版本或指定单语交付。
+
 命令在技能目录执行，传入独立的发布副本目录。脚本会更新副本里的 index.html。作品页需 index.html、icon.png、cover.png 和 page.json。最小 page.json 示例如下，适用于空格触发单次跳跃的游戏。
 
 ```json
