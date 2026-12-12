@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://bitendo.online"><img src="skills/bitendo-retro-game-creator/assets/brand/bitendo-bitboy.svg" width="320" alt="Bitendo"></a>
+</p>
+
 # Bitendo-Retro Game Creator
 
 [English](README.md) · **简体中文** · [七款游戏制作手记](docs/games.zh-CN.md) · [Bitendo 官网](https://bitendo.online)

@@ -9,6 +9,14 @@ from string import Template
 from urllib.parse import quote
 
 
+ASSETS = Path(__file__).resolve().parents[1] / "assets"
+
+
+def brand_uri(filename):
+    data = (ASSETS / "brand" / filename).read_bytes()
+    return "data:image/svg+xml;base64," + base64.b64encode(data).decode("ascii")
+
+
 def asset(directory, name):
     if not isinstance(name, str) or not name or Path(name).is_absolute():
         raise ValueError(f"请提供本地素材的相对路径 {name}")
@@ -49,8 +57,7 @@ def showcase_media(directory, shots):
 
 def prepare_bitboy(directory, config, fields):
     """Install the opted-in input bridge in the release copy, keeping the game standalone."""
-    assets = Path(__file__).resolve().parents[1] / "assets"
-    host = assets / "game-boy"
+    host = ASSETS / "game-boy"
     fields.update(bitboy_css="", bitboy_host="")
     entry = directory / "index.html"
     original = entry.read_text(encoding="utf-8")
@@ -73,7 +80,7 @@ def prepare_bitboy(directory, config, fields):
             if name:
                 asset(directory, name)
                 block += f"<{tag}>" + (directory / name).read_text(encoding="utf-8") + f"</{tag}>"
-        block += '<script>' + (assets / "bitboy-input.js").read_text(encoding="utf-8") + '</script><!-- bitboy:end -->'
+        block += '<script>' + (ASSETS / "bitboy-input.js").read_text(encoding="utf-8") + '</script><!-- bitboy:end -->'
         end = page.lower().rfind("</body>")
         if end < 0:
             end = len(page)
@@ -85,6 +92,7 @@ mountBitBoy({frame,root:document.body,anchor:document.querySelector('.title-acti
   title:document.querySelector('h1').textContent,cover:'data:image/png;base64,""" + art + """',shellURL:'bitboy.html'});
 """
         shell = (host / "index.html").read_text(encoding="utf-8")
+        shell = shell.replace("../brand/symbol-white.svg", fields["brand_icon"])
         redirect = '<script>if(window===parent)location.replace("showcase.html#bitboy")</script>'
         (directory / "bitboy.html").write_text(shell.replace("</head>", redirect + "</head>", 1), encoding="utf-8")
     if page != original:
@@ -132,7 +140,11 @@ def build(directory):
     grid = data.get("iconGrid")
     if grid is not None and (type(grid) is not int or grid < 1):
         raise ValueError("iconGrid 应为原生图标每边的格数")
-    fields = {"icon_grid": str(grid) if grid else ""}
+    fields = {
+        "icon_grid": str(grid) if grid else "",
+        "brand_logo": brand_uri("bitendo-bitboy.svg"),
+        "brand_icon": brand_uri("symbol-white.svg"),
+    }
     for key in ("title", "description", "action"):
         value = data.get(key)
         if not isinstance(value, str) or not value.strip():
@@ -172,7 +184,7 @@ def build(directory):
     fields["download"] = f'<a class="download" href="{download}" aria-label="下载作品" download>下载</a>'
     prepare_bitboy(directory, data.get("bitboy"), fields)
     embed_showcase(directory, data)
-    template = Path(__file__).resolve().parents[1] / "assets/showcase.html"
+    template = ASSETS / "showcase.html"
     site = template.parent
     fields["details_css"] = (site / "work-details.css").read_text(encoding="utf-8")
     fields["gallery_js"] = (site / "work-gallery.js").read_text(encoding="utf-8") if fields["introduction"] else ""

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#e6e7eb">
 <title>Bitendo BITBOY · Sky Hop</title>
+<link rel="icon" type="image/svg+xml" href="../brand/symbol-white.svg">
 <style>
 *{box-sizing:border-box}
 body{margin:0;color:#1d2132;background:#e9e9ed;font-family:Arial,"PingFang SC","Microsoft Yahei",sans-serif}
@@ -13,7 +14,7 @@ main:before{content:"";position:absolute;inset:0;background:radial-gradient(#4c5
 header{position:absolute;z-index:2;display:flex;align-items:center;justify-content:space-between;top:max(28px,env(safe-area-inset-top));left:3.1vw;right:3.1vw;pointer-events:none}
 .brand,.tools,button{display:flex;align-items:center}
 .brand{font-size:25px;font-weight:900;letter-spacing:-1.5px;gap:10px}
-.brand svg{color:#aa094a;width:32px;height:32px}
+.brand img{width:36px;height:auto}
 .tools{pointer-events:auto;gap:10px}
 button{position:relative;justify-content:center;height:44px;min-width:44px;border-radius:30px;border:1px solid #191b3126;background:#ffffff80;color:inherit;cursor:pointer;box-shadow:0 2px 4px #1e234307;font:inherit;transition:background .16s,box-shadow .16s}
 button svg{fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;width:21px;height:21px}
@@ -40,7 +41,7 @@ p{font-size:13px;color:#555967;line-height:1.7;margin:17px 0 0}
 @media(max-aspect-ratio: 5/4),(max-width:800px){
  header{top:max(18px,env(safe-area-inset-top));left:5vw;right:5vw}
  .brand{font-size:21px;gap:7px}
- .brand svg{width:26px}
+ .brand img{width:30px}
  .tools{gap:7px}
  button{height:39px;min-width:39px}
  #download{padding:0 12px;font-size:13px;gap:5px}
@@ -49,7 +50,7 @@ p{font-size:13px;color:#555967;line-height:1.7;margin:17px 0 0}
  .device{width:min(91vw,calc((100dvh - 110px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .609))}
 }
 @media(max-width:445px){#download span{display:none}#download{padding:0}}
-@media(max-width:350px){.brand svg{display:none}.tools{gap:4px}}
+@media(max-width:370px){.brand span{display:none}.tools{gap:4px}}
 @media(max-height:520px) and (orientation:landscape){
  main{padding:0}.device{width:57dvh}.brand{font-size:18px}.tools{flex-direction:column}header{align-items:flex-start}#download span{display:none}#download{padding:0}
 }
@@ -71,10 +72,7 @@ p{font-size:13px;color:#555967;line-height:1.7;margin:17px 0 0}
 <body>
 <main>
  <header>
-  <div class="brand">
-   <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h2v3h2v1h2V4h2V1h2v4h1v2h2v6h-2v-3h-1v4h-2v-2H5v2H3v-4H2v3H0V7h2V5h1zm1 6v2h2V7zm6 0v2h2V7zM1 14h2v1H1zm12 0h2v1h-2z"/></svg>
-   Bitendo
-  </div>
+  <div class="brand"><img src="../brand/symbol-white.svg" alt="Bitendo"><span>Bitendo</span></div>
   <nav class="tools" aria-label="掌机工具">
    <button id="replay" aria-label="重播插卡动画" data-hint="重播插卡 (R)">
     <svg viewBox="0 0 24 24"><path d="M3 4v6h6M3.5 10a8.5 8.5 0 1 1 1.4 7"/></svg>
@@ -996,7 +994,7 @@ if(window.parent!==window && location.search==='?player') {
   back.setAttribute('aria-label','游戏介绍');
   back.onclick=()=>parent.postMessage({type:'bitboy:info'},'*');
   const brand=document.querySelector('.brand');
-  brand.lastChild.textContent='BitBoy';
+  brand.querySelector('span').textContent='BitBoy';
   document.getElementById('lcd').setAttribute('aria-label','跳过开机动画');
   document.getElementById('gbDesc').textContent='方向键和机身按键操控卡带，点问号查看操作。';
   const label=game.querySelector('[clip-path="url(#cartPrint)"]');

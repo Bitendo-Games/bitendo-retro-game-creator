@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>$title · Bitendo</title><link rel="icon" href="icon.png">
+<title>$title · Bitendo</title><link rel="icon" type="image/svg+xml" href="$brand_icon">
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:light;--ink:#183c3d;--paper:#faf7ef;--line:#c7cec1}
@@ -10,8 +10,7 @@ body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 system-ui,
 main,.bar{width:min(1500px,100%);margin:auto;padding:0 clamp(16px,3vw,52px)}
 header{border-bottom:1px solid var(--line)}
 .bar,.identity,.stage-head{display:flex;align-items:center}
-.bar{min-height:54px;gap:10px;font:bold 21px/1 monospace}
-.mark{display:grid;place-items:center;width:25px;height:25px;background:var(--ink);color:#ffcd90;box-shadow:3px 3px #dc9360}
+.bar{min-height:58px}
 .identity{gap:15px;margin:24px 0 20px}.icon{width:var(--icon-size,52px);height:auto;border-radius:22%;image-rendering:pixelated}
 h1{margin:0;font-size:clamp(28px,3vw,44px);line-height:1.15;letter-spacing:-.04em}.author{margin:3px 0 0}
 .layout{display:grid;grid-template-columns:minmax(0,2.18fr) minmax(260px,1fr);align-items:start;gap:clamp(18px,2.2vw,36px);padding-bottom:36px}
@@ -46,7 +45,7 @@ $details_css
 $bitboy_css
 </style></head>
 <body>
-<header><div class="bar"><span class="mark" aria-hidden="true">B</span>Bitendo</div></header>
+<header><div class="bar"><img class="brand-logo" src="$brand_logo" width="148" height="38" alt="Bitendo"></div></header>
 <main>
 <div class="identity"><img class="icon" data-grid="$icon_grid" src="icon.png" alt=""><h1>$title</h1><div class="title-actions">$download<button type="button" id="share">分享</button></div></div>
 <div class="layout">
