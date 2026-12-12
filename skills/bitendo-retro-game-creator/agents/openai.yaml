@@ -1,6 +1,6 @@
 interface:
   display_name: "Bitendo-Retro Game Creator"
-  short_description: "Discuss, build and port indie games · MCP uploads in testing"
+  short_description: "Build and localize indie games · MCP uploads in testing"
   icon_small: "./assets/brand/symbol-white.svg"
   icon_large: "./assets/brand/icon.png"
   brand_color: "#FF6B00"

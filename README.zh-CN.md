@@ -43,7 +43,7 @@
 3. **完成移植。** 在副本中对照原版，用键盘、触摸和目标掌机按键重走同一局。检查失焦、暂停、受限存储与窄屏布局。
 4. **本地交付。** 保留源码、可玩入口、操作表和测试记录。按需生成作品页和独立投稿包。[移植与打包步骤](skills/bitendo-retro-game-creator/references/port.md) · [技能入口](skills/bitendo-retro-game-creator/SKILL.md)
 
-工具使用 Python 3.10 及以上版本。生成作品页仅需标准库，校验 ZIP 需要 Pillow，四视图切片和关节模型还需要 NumPy。内置作品页与 BitBoy 界面使用中文。
+工具使用 Python 3.10 及以上版本。生成作品页仅需标准库，校验 ZIP 需要 Pillow，四视图切片和关节模型还需要 NumPy。[多语言交付](skills/bitendo-retro-game-creator/references/localization.md)支持本地化介绍、封面排版和分语言投稿包。可选的封面工具使用 Python Playwright 与 Chromium。
 
 [七款游戏制作手记](docs/games.zh-CN.md)记录了计分、视线引导、平衡、节奏和状态切换的具体做法。案例仅收录压缩后的实机图与制作笔记，游戏工程和可玩文件保留在原项目。
 

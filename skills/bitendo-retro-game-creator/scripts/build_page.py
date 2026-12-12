@@ -26,7 +26,7 @@ def asset(directory, name):
     return quote(path.relative_to(directory.resolve()).as_posix())
 
 
-def showcase_media(directory, shots):
+def showcase_media(directory, shots, tr=str):
     if not isinstance(shots, list):
         raise ValueError("screenshots 应为截图列表")
     if not shots:
@@ -44,13 +44,13 @@ def showcase_media(directory, shots):
                 raise ValueError(f"请补充「{shot['label']}」的截图介绍")
             paragraph = f'<p>{escape(body.strip())}</p>'
         stories.append(
-            f'<article><img src="{src}" alt="{label}实机画面">'
+            f'<article><img src="{src}" alt="{label}{tr("实机画面")}">'
             f'<div><h3>{label}</h3>{paragraph}</div></article>'
         )
     return (
-        '<section class="work-gallery" aria-labelledby="intro-title">'
+        tr('<section class="work-gallery" aria-labelledby="intro-title">'
         '<div class="story-head"><h2 id="intro-title">作品介绍</h2></div>'
-        '<div class="story-track" role="group" aria-label="实机图文">'
+        '<div class="story-track" role="group" aria-label="实机图文">')
         + "".join(stories) + '</div></section>'
     )
 
@@ -132,7 +132,7 @@ def embed_showcase(directory, data):
         entry.write_text(page, encoding="utf-8")
 
 
-def build(directory):
+def build(directory, tr=str):
     for name in ("index.html", "icon.png", "cover.png", "page.json"):
         if not (directory / name).is_file():
             raise ValueError(f"缺少发布资料 {name}")
@@ -154,11 +154,11 @@ def build(directory):
     if not isinstance(tags, list) or not all(isinstance(tag, str) and tag.strip() for tag in tags):
         raise ValueError("tags 应为非空标签组成的列表")
     items = "".join(f"<li>{escape(tag)}</li>" for tag in dict.fromkeys(t.strip() for t in tags))
-    fields["tags"] = f'<ul class="work-tags" aria-label="作品标签">{items}</ul>' if items else ""
+    fields["tags"] = f'<ul class="work-tags" aria-label="{tr("作品标签")}">{items}</ul>' if items else ""
     author = data.get("author", "")
     if not isinstance(author, str):
         raise ValueError("author 应为署名文本")
-    fields["author"] = escape(author.strip() or "尚未署名")
+    fields["author"] = escape(author.strip()) or tr("尚未署名")
     avatar = data.get("authorAvatar")
     fields["avatar"] = (f'<img class="avatar" src="{asset(directory, avatar)}" alt="">'
                         if avatar else f'<span class="avatar" aria-hidden="true">{escape(author[:1] or "◇")}</span>')
@@ -170,8 +170,8 @@ def build(directory):
         if not isinstance(meaning, str) or not meaning.strip():
             raise ValueError(f"请补充 {control} 的操作说明")
         rows.append(f"<div><dt>{escape(control)}</dt><dd>{escape(meaning)}</dd></div>")
-    fields["controls"] = '<details class="card"><summary>操作说明</summary><dl>' + "".join(rows) + "</dl></details>" if rows else ""
-    fields["introduction"] = showcase_media(directory, data.get("screenshots", []))
+    fields["controls"] = tr('<details class="card"><summary>操作说明</summary><dl>') + "".join(rows) + "</dl></details>" if rows else ""
+    fields["introduction"] = showcase_media(directory, data.get("screenshots", []), tr)
     titled = asset(directory, data["coverWithTitle"]) if data.get("coverWithTitle") else ""
     show_title = data.get("showCoverTitle", False)
     if type(show_title) is not bool or (show_title and not titled):
@@ -181,17 +181,18 @@ def build(directory):
     if data.get("package"):
         selected = data.get("packageWithTitle") if show_title else data["package"]
         download = asset(directory, selected)
-    fields["download"] = f'<a class="download" href="{download}" aria-label="下载作品" download>下载</a>'
+    fields["download"] = f'<a class="download" href="{download}" aria-label="{tr("下载作品")}" download>{tr("下载")}</a>'
     prepare_bitboy(directory, data.get("bitboy"), fields)
+    fields["bitboy_host"] = tr(fields["bitboy_host"])
     embed_showcase(directory, data)
     template = ASSETS / "showcase.html"
     site = template.parent
     fields["details_css"] = (site / "work-details.css").read_text(encoding="utf-8")
-    fields["gallery_js"] = (site / "work-gallery.js").read_text(encoding="utf-8") if fields["introduction"] else ""
+    fields["gallery_js"] = tr((site / "work-gallery.js").read_text(encoding="utf-8")) if fields["introduction"] else ""
     fields["activity_script"] = template.with_name("work-card.js").read_text(encoding="utf-8")
-    profile = Template(template.with_name("creator.html").read_text(encoding="utf-8")).substitute(fields)
+    profile = Template(tr(template.with_name("creator.html").read_text(encoding="utf-8"))).substitute(fields)
     (directory / "creator.html").write_text(profile, encoding="utf-8")
-    page = Template(template.read_text(encoding="utf-8")).substitute(fields)
+    page = Template(tr(template.read_text(encoding="utf-8"))).substitute(fields)
     output = directory / "showcase.html"
     output.write_text(page, encoding="utf-8")
     return output

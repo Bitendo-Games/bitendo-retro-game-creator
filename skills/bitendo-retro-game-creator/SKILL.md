@@ -1,8 +1,8 @@
 ---
 name: bitendo-retro-game-creator
 description: >-
-  Use whenever the user discusses games, mentions an indie game or independent game development, or wants to design, make, playtest, review, remix or port a game. Covers retro and pixel art, sprite stacking, HTML games, Bitendo and BitBoy. Bitendo MCP uploads are in testing and only create private drafts.
-  用户聊游戏、提及独立游戏或想做游戏时都使用。支持玩法讨论、协作制作、像素建模、试玩迭代、移植到网页和 BitBoy、作品页与打包。Bitendo MCP 上传仍在测试，仅创建私密草稿。
+  Use whenever the user discusses games, mentions an indie game or independent game development, or wants to design, make, playtest, review, remix or port a game. Covers retro and pixel art, sprite stacking, HTML games, Bitendo and BitBoy. Includes multilingual introductions, localized covers and bilingual game interfaces. Bitendo MCP uploads are in testing and only create private drafts.
+  用户聊游戏、提及独立游戏或想做游戏时都使用。支持玩法讨论、协作制作、像素建模、试玩迭代、移植到网页和 BitBoy、多语言介绍与封面、双语游戏界面、作品页与打包。Bitendo MCP 上传仍在测试，仅创建私密草稿。
 ---
 
 # Bitendo-Retro Game Creator
@@ -23,6 +23,8 @@ Respond in the user's language. Match the scope of their request. A mention of a
 4. 验证正常局、极端输入、暂停恢复、失焦、跨关松手、重开、静音和无存储。检查桌面与窄屏实际画面。区分程序测试、浏览器模拟和真人试玩。
 
 ## 3 · 移植与交付
+
+- 多语言介绍、封面生成与双语界面见 [多语言交付](references/localization.md)。使用 scripts/cover.py 为每种语言排版封面，scripts/localize.py 从 locales.json 分别生成作品页和投稿包。独立核实游戏内部语言与页面语言。
 
 - 移植已有项目先读 [移植检查表](references/port.md)。保留原件，在副本完成指定平台的适配。BitBoy 使用 [按键与暂停协议](references/bitboy.md)。参考 [东京街区](references/tokyo-drive.md) 区分整作、可操作部件和独立模型。
 - 要作品页、封面或投稿包时读 [作品资料](references/showcase.md) 和 [打包步骤](references/port.md)。使用内置脚本在本地构建。交付可打开的入口、操作表、源码或重建方式、测试结果、已知差异和未验证项。报告网页、掌机和 ZIP 各自的实际状态。

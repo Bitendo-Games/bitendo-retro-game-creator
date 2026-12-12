@@ -43,7 +43,7 @@ Automatic selection is enabled for game discussions, indie game mentions, design
 3. **A tested port.** Work on a copy. Compare a baseline run with keyboard, touch and the chosen handheld controls. Check focus loss, pause, storage restrictions and a narrow viewport.
 4. **Local delivery.** Keep the source, playable entry, controls and test notes. Optionally build a showcase and a separate submission archive. [Port and packaging guide](skills/bitendo-retro-game-creator/references/port.md) · [Skill entry](skills/bitendo-retro-game-creator/SKILL.md)
 
-The local tools use Python 3.10+. The showcase builder uses the standard library. ZIP validation needs Pillow. The slicer and articulated model tools use Pillow and NumPy. The bundled showcase and BitBoy interface use Chinese labels.
+The local tools use Python 3.10+. The showcase builder uses the standard library. ZIP validation needs Pillow. The slicer and articulated model tools use Pillow and NumPy. [Multilingual editions](skills/bitendo-retro-game-creator/references/localization.md) include localized copy, cover titles and separate game packages. The optional cover renderer uses Python Playwright and Chromium.
 
 [Read all seven production notes](docs/games.md) for examples of scoring, attention, balance, input timing and state changes. The gallery contains compressed screenshots and design notes. Game source files and downloadable games stay with their original projects.
 
