@@ -1,13 +1,22 @@
 ---
 name: bitendo-retro-game-creator
 description: >-
-  Use whenever the user discusses games, mentions an indie game or independent game development, or wants to design, make, playtest, review, remix or port a game. Covers retro and pixel art, sprite stacking, HTML games, Bitendo and BitBoy. For new releases create Chinese and English copy and generate two independent illustrated covers by default. Preserve the original cover for existing Chinese editions. Bitendo MCP uploads are in testing and only create private drafts.
-  用户聊游戏、提及独立游戏或想做游戏时都使用。支持玩法讨论、协作制作、像素建模、试玩迭代、移植到网页和 BitBoy、双语游戏界面、作品页与打包。新作默认交付中英文案和两张独立生成的封面。Bitendo MCP 上传仍在测试，仅创建私密草稿。
+  Use whenever the user discusses games, mentions an indie game or independent game development, or wants to design, make, playtest, review, remix or port a game. Includes Bitendo Publish, model Remix packaging and extraction, and Xiaohongshu mini-tool delivery. Covers retro and pixel art, sprite stacking, HTML games, Bitendo and BitBoy. For new releases create Chinese and English copy and generate two independent illustrated covers by default. Preserve the original cover for existing Chinese editions. Bitendo MCP uploads are in testing and only create private drafts.
+  用户聊游戏、提及独立游戏或想做游戏时都使用。支持玩法讨论、协作制作、像素建模、试玩迭代、移植到网页和 BitBoy、双语游戏界面、作品页与打包。新作默认交付中英文案和两张独立生成的封面。Bitendo MCP 上传仍在测试，仅创建私密草稿。内置 Bitendo Publish，支持动态模型提取与 Remix、发布更新及小红书小工具适配和上传。
 ---
 
 # Bitendo-Retro Game Creator
 
 Respond in the user's language. Match the scope of their request. A mention of an indie game may call for just one observation. Use the relevant sections below and stop at the requested outcome. Paths are relative to this skill directory.
+
+## Bitendo Publish
+
+- 已有成品可直接从[作品资料](references/showcase.md)开始，按整作、交互部件或模型准备图标、封面、署名、操作表和下载设置。构建作品页用 `scripts/build_page.py`，Issue 投稿包用 `scripts/pack.py`。更新已有作品时先按[草稿流程](references/port.md)核对原作品与当前工具能力。
+- 提取动态模型、交付可复用部件或接入下载件时，读[模型与 Remix](references/model-remix.md)。用 `scripts/model_remix.py` 打包或提取，在第二个项目验证动作、特效和锚点。作品页用 `remixPackage` 单列模型下载。以上功能随本技能分发，无需另装 bitendo-publish。
+
+## 小红书小工具
+
+目标为小红书时，先读[移动 Web 适配与发布](references/xiaohongshu.md)。使用独立 Web 版和原作方形图标，另做 3:4 封面。用 `scripts/xhs_pack.py` 预检和打包。按用户选择在本地交付或通过创服网页上传调试。送审前需当前版本手机预览通过及发布授权。此流程独立于 Bitendo 站内投稿。
 
 ## 1 · 讨论和共创
 

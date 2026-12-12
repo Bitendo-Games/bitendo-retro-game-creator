@@ -1,6 +1,6 @@
 interface:
   display_name: "Bitendo-Retro Game Creator"
-  short_description: "Bilingual games & original covers · MCP uploads in testing"
+  short_description: "Games, Bitendo Publish, Remix and Xiaohongshu mini-tools"
   icon_small: "./assets/brand/symbol-white.svg"
   icon_large: "./assets/brand/icon.png"
   brand_color: "#FF6B00"

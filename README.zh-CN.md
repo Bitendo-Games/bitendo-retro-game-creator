@@ -14,6 +14,8 @@
 
 > **MCP 上传仍在测试。** 可选的 Bitendo 工具目前仅创建临时私密试玩草稿。认领、确认公开、目录收录需要分别完成。无 MCP 也能在本地完成制作、移植和打包。
 
+**已整合 Bitendo Publish。** 只需安装这一个 Bitendo 技能，就能制作游戏、拆出交互部件、[打包或提取 Remix 模型](skills/bitendo-retro-game-creator/references/model-remix.md)、制作双语作品页、预览 BitBoy 和打包小红书小工具。小红书官方技能和账号授权按需单独配置。
+
 ## 安装
 
 把下面这句话发给 Codex。
@@ -46,6 +48,12 @@
 工具使用 Python 3.10 及以上版本。生成作品页仅需标准库，校验 ZIP 需要 Pillow，四视图切片和关节模型还需要 NumPy。[多语言交付](skills/bitendo-retro-game-creator/references/localization.md)默认包含新游戏的中英文案、两张独立生成的完整封面、双语预览清单和分语言投稿包。已有作品的中文页保留默认原图。
 
 [七款游戏制作手记](docs/games.zh-CN.md)记录了计分、视线引导、平衡、节奏和状态切换的具体做法。案例仅收录压缩后的实机图与制作笔记，游戏工程和可玩文件保留在原项目。
+
+## 发布到小红书小工具
+
+> 用 $bitendo-retro-game-creator 把我的移动 Web 游戏适配成小红书小工具。复用方形图标，生成 3:4 封面，打包后通过创服网页上传调试，等我手机预览通过再送审。
+
+[发布指南](skills/bitendo-retro-game-creator/references/xiaohongshu.md)包含开发规范、离线包检查、上传和真机预览步骤。技能自带 Python 打包工具。小红书官方开发规范与管理技能按需单独安装。
 
 ## 来源
 

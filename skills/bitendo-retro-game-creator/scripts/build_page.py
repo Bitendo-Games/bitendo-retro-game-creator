@@ -182,6 +182,14 @@ def build(directory, tr=str):
         selected = data.get("packageWithTitle") if show_title else data["package"]
         download = asset(directory, selected)
     fields["download"] = f'<a class="download" href="{download}" aria-label="{tr("下载作品")}" download>{tr("下载")}</a>'
+    if data.get("remixPackage"):
+        remix = asset(directory, data["remixPackage"])
+        if remix == download:
+            raise ValueError("Remix 包和作品下载必须分开")
+        fields["download"] = (
+            f'<a href="{remix}" aria-label="{tr("下载 Remix 模型包")}" download>Remix</a>'
+            + fields["download"]
+        )
     prepare_bitboy(directory, data.get("bitboy"), fields)
     fields["bitboy_host"] = tr(fields["bitboy_host"])
     embed_showcase(directory, data)

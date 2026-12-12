@@ -43,5 +43,7 @@ python3 scripts/pack.py "$RELEASE" "$RELEASE/bitendo-work.zip"
 
 - 本地制作、移植和打包均无需 MCP。只有用户明确要求上传并允许发送本次文件时，才检查已连接的 Bitendo 服务、目标站点与工具签名。未连接、配置不明或服务无法满足权限要求时交付本地文件，说明限制。
 - 当前测试工具 create_draft 接收 file（本机作品文件路径）、title、description、category、layers 和可选 cover（本机 PNG 路径）。发送 index.html 或 slices.png，封面单列。不要发送 ZIP、工程目录或预览页。先核实 HTML 内是否包含可公开的作者资料。
+- 新版 create_draft 支持 `updateId` 时，更新已有同名同分区作品需核对作者、公开 UUID 和当前版本，传入原 UUID。新作品或单独拆出的部件省略该字段。遇到不支持更新的工具，保留本地成果并告知限制，避免创建重复作品。
+- [动态模型](model-remix.md)含 bitendo.model/1 数据块。确认当前 MCP 支持后可用 models 传入单文件 HTML，Issue 导入器则用 other。静态横排切片使用 models 与实际层数。
 - 成功时只把私密试玩链接交给作者，测试草稿预期有效 24 小时，实际以服务回执为准。链接含访问凭证，避免写入日志、提交、截图或公共文档。超时且结果不明时先核实已有草稿，避免重复提交。
 - 认领、确认公开和目录审核分别在网站完成。报告已确认的阶段，不承诺自动更新、公开链接或上架。不能以公开投稿代替私密草稿。

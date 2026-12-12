@@ -21,6 +21,7 @@ EN = {
     "实机画面": " screenshot",
     "封面": " cover",
     "下载作品": "Download",
+    "下载 Remix 模型包": "Download Remix model",
     "下载": "Download",
     "分享作品": "Share work",
     "分享内容": "Share text",
@@ -100,6 +101,9 @@ def edition(source, target, lang, record, languages):
         )
         if key in record
     }
+    if record.get("remixPackage"):
+        copy(record["remixPackage"], "model-remix.zip")
+        data["remixPackage"] = "model-remix.zip"
     if record.get("authorAvatar"):
         copy(record["authorAvatar"], "avatar.png")
         data["authorAvatar"] = "avatar.png"
@@ -124,7 +128,11 @@ def edition(source, target, lang, record, languages):
     manifest = {
         k: data[k] for k in ("title", "description", "controls", "tags") if k in data
     }
-    manifest.update(category="games", layers=1)
+    # Issue imports expect HTML viewers in "other" and reserve "models" for PNG.
+    category = record.get("category", "other" if data.get("remixPackage") else "games")
+    if category not in ("games", "other"):
+        raise ValueError("Use games or other for HTML editions. Pack PNG models with pack.py.")
+    manifest.update(category=category, layers=1)
     write("manifest.json", manifest)
     pack(target, target / "bitendo-work.zip")
     data["package"] = "bitendo-work.zip"

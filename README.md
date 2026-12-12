@@ -14,6 +14,8 @@ A Codex skill for talking about indie games, building a playable first round tog
 
 > **MCP uploads are in testing.** The optional Bitendo tool creates a private, temporary playtest draft. Claiming the work, publishing it and getting it listed are separate steps. The skill works locally without MCP.
 
+**Bitendo Publish is built in.** Install only this skill to export projects, interactive components, or [Remix models](skills/bitendo-retro-game-creator/references/model-remix.md). The same installation builds showcase pages, BitBoy previews, and Xiaohongshu packages. Xiaohongshu provides its own platform skills and account authorization.
+
 ## Install in Codex
 
 Ask Codex to install the skill with this prompt.
@@ -46,6 +48,12 @@ Automatic selection is enabled for game discussions, indie game mentions, design
 The local tools use Python 3.10+. The showcase builder uses the standard library. ZIP validation needs Pillow. The slicer and articulated model tools use Pillow and NumPy. [Multilingual editions](skills/bitendo-retro-game-creator/references/localization.md) include Chinese and English copy, two independently illustrated covers, a side-by-side review sheet and separate game packages by default. Existing Chinese editions keep the original cover.
 
 [Read all seven production notes](docs/games.md) for examples of scoring, attention, balance, input timing and state changes. The gallery contains compressed screenshots and design notes. Game source files and downloadable games stay with their original projects.
+
+## Xiaohongshu mini-tools
+
+> Use $bitendo-retro-game-creator to adapt my mobile Web game for Xiaohongshu. Reuse the square icon, create a 3:4 cover, package the offline build and stop before uploading.
+
+The [publishing guide](skills/bitendo-retro-game-creator/references/xiaohongshu.md) covers the official development skill, local ZIP and artwork checks, browser upload, simulator testing and phone preview. The bundled Python helper runs offline. Install the official platform skills separately. Publishing requires approval of the current preview.
 
 ## Credits
 
