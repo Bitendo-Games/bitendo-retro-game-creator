@@ -1,20 +1,40 @@
-<p align="center">
-  <a href="https://bitendo.online"><img src="skills/bitendo-retro-game-creator/assets/brand/bitendo-white.svg" width="320" alt="Bitendo"></a>
-</p>
-
 # Bitendo-Retro Game Creator
 
-**English** · [简体中文](README.zh-CN.md) · [Making seven games](docs/games.md) · [Bitendo](https://bitendo.online)
+**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [Making seven games](docs/games.md) · [Bitendo](https://bitendo.online)
 
-A Codex skill for talking about indie games, building a playable first round together and porting existing games to the web and BitBoy. Start with a question as small as *Why does dropping one more teddy bear feel risky?*
+![BitBoy cartridges for Catnap, Tokyo 2048, and Mr. Bean’s Car](docs/images/launch/cover-en.webp)
 
-| [Rooftop Stacker](docs/games.md#rooftop-stacker) | [Tokyo 2048](docs/games.md#tokyo-2048) | [Coffee Timing](docs/games.md#coffee-timing) |
-| --- | --- | --- |
-| ![A teddy bear swings over a green car](docs/images/stack.webp) | ![An isometric city board at sunset](docs/images/city.webp) | ![A drop falling toward a coffee cup](docs/images/coffee.webp) |
+Use this Codex skill to build a playable first round. Already have an HTML game? Keep its mechanics, map the controls to BitBoy, and give it a cartridge with cover art, instructions, and a playable preview.
 
-> **MCP uploads are in testing.** The optional Bitendo tool creates a private, temporary playtest draft. Claiming the work, publishing it and getting it listed are separate steps. The skill works locally without MCP.
+## Turn models into a game
 
-**Bitendo Publish is built in.** Install only this skill to export projects, interactive components, or [Remix models](skills/bitendo-retro-game-creator/references/model-remix.md). The same installation builds showcase pages, BitBoy previews, and Xiaohongshu packages. Xiaohongshu provides its own platform skills and account authorization.
+![Tokyo Tower rises above pixel shops on the Tokyo 2048 board](docs/images/launch/tokyo-2048-en.webp)
+
+In [Tokyo 2048](docs/games.md#tokyo-2048), 105 pixel slices stack up to form Tokyo Tower. Put the buildings on a 4 × 4 board and give matching pairs a merge rule. Now a player can swipe two Skytrees together to build Tokyo Tower.
+
+**Related project** · [Sprite Stacking by Daniel White](https://github.com/danielwh2/sprite-stacking) shows how to turn four pixel art views into a stack of slices you can rotate in 3D.
+
+## Remix a model in your game
+
+![Godzilla turns toward a corner shop and fires a blue beam in Tokyo Drive](docs/images/launch/tokyo-drive-en.webp)
+
+In [Tokyo Drive](docs/games.md#tokyo-drive), the beam has to follow Godzilla’s mouth as the character turns. Give Codex a [Remix kit](skills/bitendo-retro-game-creator/references/model-remix.md) you have permission to reuse. Keep the model’s animation and effects, then let your game handle movement, collisions, and how buildings react.
+
+## Share a playable cartridge
+
+![A request to upload Catnap through Codex, with its cover on the BitBoy screen](docs/images/launch/codex-en.webp)
+
+Use the built-in Bitendo Publish tools to make a local showcase for [Catnap](docs/games.md#catnap). Try rotating and dropping a cat on BitBoy. When it feels right, ask Codex to “Upload Catnap to Bitendo so I can playtest it first.”
+
+**Bitendo MCP uploads are in testing.** An upload creates a temporary private draft. Claim it on the site and confirm publication before sharing a public link. Catalog listing is reviewed separately. You can build, port, and package games locally without MCP.
+
+## Adapt Catnap for Xiaohongshu
+
+![Catnap’s portrait cover beside a playable Xiaohongshu Mini Tool on a phone](docs/images/launch/xiaohongshu-en.webp)
+
+Start with the mobile web version, reuse its square icon, and add a 3:4 portrait cover. Ask Codex to build the offline package. On a phone, check whether your thumb blocks the landing spot as you rotate and drop a cat.
+
+The [Xiaohongshu Mini Tools guide](skills/bitendo-retro-game-creator/references/xiaohongshu.md) covers the official platform skills, account authorization, and test uploads. Approve the phone preview before submitting for review.
 
 ## Install in Codex
 
@@ -48,12 +68,6 @@ Automatic selection is enabled for game discussions, indie game mentions, design
 The local tools use Python 3.10+. The showcase builder uses the standard library. ZIP validation needs Pillow. The slicer and articulated model tools use Pillow and NumPy. [Multilingual editions](skills/bitendo-retro-game-creator/references/localization.md) include Chinese and English copy, two independently illustrated covers, a side-by-side review sheet and separate game packages by default. Both editions share the same pixel scale, lighting and palette. Compose each illustration around its own lettering. Keep the source art when refreshing a cover.
 
 [Read all seven production notes](docs/games.md) for examples of scoring, attention, balance, input timing and state changes. The gallery contains compressed screenshots and design notes. Game source files and downloadable games stay with their original projects.
-
-## Xiaohongshu mini-tools
-
-> Use $bitendo-retro-game-creator to adapt my mobile Web game for Xiaohongshu. Reuse the square icon, create a 3:4 cover, package the offline build and stop before uploading.
-
-The [publishing guide](skills/bitendo-retro-game-creator/references/xiaohongshu.md) covers the official development skill, local ZIP and artwork checks, browser upload, simulator testing and phone preview. The bundled Python helper runs offline. Install the official platform skills separately. Publishing requires approval of the current preview.
 
 ## Credits
 
