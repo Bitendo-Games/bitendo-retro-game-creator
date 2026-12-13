@@ -1,12 +1,20 @@
-# 七款游戏制作手记
+<h1 align="center">七款游戏制作手记</h1>
 
-[返回首页](../README.zh-CN.md) · [English](games.md)
+<p align="center">
+  <a href="games.md">English</a> &nbsp;·&nbsp; <strong><a href="games.zh-CN.md">简体中文</a></strong>
+</p>
+
+<p align="center">
+  <a href="../README.zh-CN.md">Skill 介绍</a> &nbsp;·&nbsp; <a href="../INSTALL.zh-CN.md">安装指南</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">去 Bitendo 玩游戏</a>
+</p>
 
 从猫咪身体怎样消除，到掌机上怎样只用一个键控制多种动作，每一篇都选了一条会影响玩家判断的规则。图为本地版本的实机截图，下面的复测方法可以直接用在下一轮共创中。
 
 ## 猫猫方块
 
-![暮色屋顶上，橘猫方块正对着猫窝中间的缝隙](images/catnap.webp)
+<p align="center">
+  <img src="images/catnap.webp" width="672" alt="暮色屋顶上，橘猫方块正对着猫窝中间的缝隙">
+</p>
 
 **让一只猫始终保持完整。** 在 9 列 15 行的猫窝里，开局按 ↑ 再按空格，橘猫就能滑进中央的竖缝。虚线提前给出落点，玩家可以先看结果再直落。
 
@@ -16,7 +24,9 @@
 
 ## Tokyo 2048
 
-![泡沫街区的等距建筑与右侧经营手机](images/city.webp)
+<p align="center">
+  <img src="images/city.webp" width="672" alt="泡沫街区的等距建筑与右侧经营手机">
+</p>
 
 **让玩家决定何时冒险。** 短划移动店铺，按住约 0.3 秒再拖动可以转动棋盘。旋转后，输入沿最接近的街道轴向移动。转镜头本身不消耗步数。
 
@@ -26,7 +36,9 @@
 
 ## 车顶叠叠乐
 
-![伦敦晚霞下，泰迪熊正摆过绿色小车的车顶](images/stack.webp)
+<p align="center">
+  <img src="images/stack.webp" width="672" alt="伦敦晚霞下，泰迪熊正摆过绿色小车的车顶">
+</p>
 
 **给倒塌一个能看懂的起点。** 按空格松开吊钩，物件带着横向速度落下。熊放得稳，后面加上一张重沙发，整摞仍有可能从下层倾倒。
 
@@ -36,7 +48,9 @@
 
 ## Coffee Timing
 
-![山湖清晨，水滴落进杯口的金圈](images/coffee.webp)
+<p align="center">
+  <img src="images/coffee.webp" width="672" alt="山湖清晨，水滴落进杯口的金圈">
+</p>
 
 **从松手到跟拍。** 三站十二单共用九种操作。第一站先让玩家看着秤松手，再追踪水量，最后看杯口接滴。每单八滴，三个地点的集章门槛依次是五、六、七滴。配方放进可选手记，结算后能直接接下一单。
 
@@ -46,7 +60,9 @@
 
 ## ORBIT
 
-![海岸发射台与两条独立的姿态和时机指示条](images/orbit.webp)
+<p align="center">
+  <img src="images/orbit.webp" width="672" alt="海岸发射台与两条独立的姿态和时机指示条">
+</p>
 
 **把两种判断分开显示。** 这款非官方航天街机游戏用上方黄针表示姿态偏差，下方白线表示动作时机。左右键微调，空格确认。第一项动作前取消姿态干扰，让玩家先读懂一条信号。
 
@@ -56,7 +72,9 @@
 
 ## 掷圣杯
 
-![潮汕祠堂里，两枚红色杯筊悬在地面上方](images/shengbei.webp)
+<p align="center">
+  <img src="images/shengbei.webp" width="672" alt="潮汕祠堂里，两枚红色杯筊悬在地面上方">
+</p>
 
 **让动作与结果对得上。** 按住蓄力，松手后两枚杯筊各自翻转、落地和弹起。力度影响轨迹。结果由独立抽样决定，落地朝向要与文字相符。一平一凸为圣杯，两平为笑杯，两凸为阴杯。
 
@@ -66,11 +84,15 @@
 
 ## 东京街区
 
-![鸥翼飞行车飞过街口，地面投影标出高度](images/tokyo.webp)
+<p align="center">
+  <img src="images/tokyo.webp" width="672" alt="鸥翼飞行车飞过街口，地面投影标出高度">
+</p>
 
 **同一辆车可以交付三种体验。** 整个街区保留驾驶、步行和换乘。独立试驾保留地面、相机和车辆状态。只展示模型时，保留车身、双门、转轴和开合进度。中途转动视角，车门仍应停在同一角度。
 
-<img src="images/handheld.webp" width="260" alt="BitBoy 手机预览，变身后 A 键控制持续动作">
+<p align="center">
+  <img src="images/handheld.webp" width="260" alt="BitBoy 手机预览，变身后 A 键控制持续动作">
+</p>
 
 移植到 BitBoy 后，A 键平时负责上下车，变身后改为按住吐息。打开帮助或离开掌机时释放持续输入，保留角色状态。返回后继续使用同一个游戏实例。
 

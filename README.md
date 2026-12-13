@@ -1,74 +1,91 @@
-# Bitendo-Retro Game Creator
+<h1 align="center">Bitendo · Retro Game&nbsp;Creator</h1>
 
-**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [Making seven games](docs/games.md) · [Bitendo](https://bitendo.online)
+<p align="center">
+  <strong><a href="README.md">English</a></strong> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-![BitBoy cartridges for Catnap, Tokyo 2048, and Mr. Bean’s Car](docs/images/launch/cover-en.webp)
+<p align="center">
+  <strong>Turn a game idea into a playable cartridge</strong>
+</p>
 
-Use this Codex skill to build a playable first round. Already have an HTML game? Keep its mechanics, map the controls to BitBoy, and give it a cartridge with cover art, instructions, and a playable preview.
+<p align="center">
+  <a href="INSTALL.md">Install</a> &nbsp;·&nbsp; <a href="docs/games.md">Game notes</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">Play on Bitendo</a>
+</p>
 
-## Turn models into a game
+**Retro Game Creator** is a Codex skill for making retro games. Start with a rule as simple as “release to jump,” a set of pixel models, or an HTML game you already play. Try a round in the browser, tune the part that feels off, then turn it into a BitBoy cartridge with cover art, controls and a playable preview.
 
-![Tokyo Tower rises above pixel shops on the Tokyo 2048 board](docs/images/launch/tokyo-2048-en.webp)
+<p align="center">
+  <img src="docs/images/launch/cover-en.webp" width="672" alt="BitBoy cartridges for Catnap, Tokyo 2048, and Mr. Bean’s Car">
+</p>
 
-In [Tokyo 2048](docs/games.md#tokyo-2048), 105 pixel slices stack up to form Tokyo Tower. Put the buildings on a 4 × 4 board and give matching pairs a merge rule. Now a player can swipe two Skytrees together to build Tokyo Tower.
+## Play the first round
 
-**Related project** · [Sprite Stacking by Daniel White](https://github.com/danielwh2/sprite-stacking) shows how to turn four pixel art views into a stack of slices you can rotate in 3D.
+> Make a one-button delivery game. Hold to charge, release to jump between rooftops. Give me one delivery and an instant retry if I fall.
 
-## Remix a model in your game
+The first build needs two rooftops, a parcel and a jump. Did you fall short or sail past the landing? If you keep releasing too late, ask Codex to change only the landing cue. Keep the jump distance and score the same. Play again with the sound off to see if the new cue helps.
 
-![Godzilla turns toward a corner shop and fires a blue beam in Tokyo Drive](docs/images/launch/tokyo-drive-en.webp)
-
-In [Tokyo Drive](docs/games.md#tokyo-drive), the beam has to follow Godzilla’s mouth as the character turns. Give Codex a [Remix kit](skills/bitendo-retro-game-creator/references/model-remix.md) you have permission to reuse. Keep the model’s animation and effects, then let your game handle movement, collisions, and how buildings react.
-
-## Share a playable cartridge
-
-![A request to upload Catnap through Codex, with its cover on the BitBoy screen](docs/images/launch/codex-en.webp)
-
-Use the built-in Bitendo Publish tools to make a local showcase for [Catnap](docs/games.md#catnap). Try rotating and dropping a cat on BitBoy. When it feels right, ask Codex to “Upload Catnap to Bitendo so I can playtest it first.”
-
-**Bitendo MCP uploads are in testing.** An upload creates a temporary private draft. Claim it on the site and confirm publication before sharing a public link. Catalog listing is reviewed separately. You can build, port, and package games locally without MCP.
-
-## Adapt Catnap for Xiaohongshu
-
-![Catnap’s portrait cover beside a playable Xiaohongshu Mini Tool on a phone](docs/images/launch/xiaohongshu-en.webp)
-
-Start with the mobile web version, reuse its square icon, and add a 3:4 portrait cover. Ask Codex to build the offline package. On a phone, check whether your thumb blocks the landing spot as you rotate and drop a cat.
-
-The [Xiaohongshu Mini Tools guide](skills/bitendo-retro-game-creator/references/xiaohongshu.md) covers the official platform skills, account authorization, and test uploads. Approve the phone preview before submitting for review.
-
-## Install in Codex
-
-Ask Codex to install the skill with this prompt.
-
-```text
-Install the Codex skill from https://github.com/Bitendo-Games/bitendo-retro-game-creator/tree/main/skills/bitendo-retro-game-creator
-```
-
-Alternatively, download the repository and copy the entire [skill directory](skills/bitendo-retro-game-creator) into `~/.codex/skills/` or your custom `$CODEX_HOME/skills/`. Restart Codex. The three earlier skills are unnecessary. Keep one copy of the new skill.
-
-Automatic selection is enabled for game discussions, indie game mentions, design, implementation and porting in English and Chinese. The host selects skills for each prompt. To select this one explicitly, type `$bitendo-retro-game-creator`.
-
-## Try it
-
-| Goal | Prompt |
+| What you have | What to ask Codex |
 | --- | --- |
-| Discuss | “I played an indie game where one bad landing topples the whole stack. How could the game show me which layer gave way?” |
-| Co-create | “Let’s make a one-button rooftop delivery game. Build a playable round with a quick retry. I’ll try the timing before we add levels.” |
-| Iterate | “I released too late three times. Keep the scoring and make the landing cue easier to read with sound off.” |
-| Port | “Take my HTML game to BitBoy. Map jump to A, keep desktop controls and check that opening help releases held input.” |
-| Package | “Make a local showcase and validate a submission ZIP. Keep everything offline.” |
+| A rule to work out | One cat spans two rows. If I clear both at once, how many cats should I collect? Walk me through two scoring options. |
+| A set of pixel buildings | Merge shops into towers. When I rotate the board, keep my swipes aligned with the streets. |
+| An HTML game | Keep keyboard controls and map jump to A on BitBoy. Check that returning from Help never triggers a stray jump. |
 
-## What you get
+[Install in Codex](INSTALL.md) · [Read the seven game design notes](docs/games.md)
 
-1. **A playable loop.** Agree on a player action, build the shortest round that tests it, then compare success, failure and retry. Keep the existing engine when extending a project.
-2. **Art and feedback.** Use flat sprites or turn a four-view sheet into stacked pixel slices. Inspect rotating parts and attach effects to the same pivots. The package includes a Canvas renderer and particle helpers.
-3. **A tested port.** Work on a copy. Compare a baseline run with keyboard, touch and the chosen handheld controls. Check focus loss, pause, storage restrictions and a narrow viewport.
-4. **Local delivery.** Keep the source, playable entry, controls and test notes. Optionally build a showcase and a separate submission archive. [Port and packaging guide](skills/bitendo-retro-game-creator/references/port.md) · [Skill entry](skills/bitendo-retro-game-creator/SKILL.md)
+## Turn one model into a game
 
-The local tools use Python 3.10+. The showcase builder uses the standard library. ZIP validation needs Pillow. The slicer and articulated model tools use Pillow and NumPy. [Multilingual editions](skills/bitendo-retro-game-creator/references/localization.md) include Chinese and English copy, two independently illustrated covers, a side-by-side review sheet and separate game packages by default. Both editions share the same pixel scale, lighting and palette. Compose each illustration around its own lettering. Keep the source art when refreshing a cover.
+<p align="center">
+  <img src="docs/images/launch/tokyo-2048-en.webp" width="672" alt="Tokyo Tower rises above pixel shops on the Tokyo 2048 board">
+</p>
 
-[Read all seven production notes](docs/games.md) for examples of scoring, attention, balance, input timing and state changes. The gallery contains compressed screenshots and design notes. Game source files and downloadable games stay with their original projects.
+In [Tokyo 2048](docs/games.md#tokyo-2048), **105 pixel slices** stack up to form Tokyo Tower. Build a collection of shops, stations and high-rises the same way and place them on a 4 × 4 board. Swipe a street to merge matching buildings. Eventually, two Skytrees become Tokyo Tower.
+
+Now give players a reason to hesitate. The chance of a successful merge drops from 90% by day to 80% at night. A failed attempt leaves both buildings standing and guarantees the next merge at that tier. Do you wait for sunrise or take a chance while the corner is still open?
+
+**Related project** · [Daniel White’s Sprite Stacking](https://github.com/danielwh2/sprite-stacking) shows how to turn four pixel art views into a stack of slices you can rotate in 3D.
+
+## Download a Remix model and give it a new home
+
+<p align="center">
+  <img src="docs/images/launch/tokyo-drive-en.webp" width="672" alt="Godzilla turns toward a corner shop and fires a blue beam in Tokyo Drive">
+</p>
+
+In [Tokyo Drive](docs/games.md#tokyo-drive), Godzilla turns a corner and the beam stays attached to its mouth. When you move the character to a new city, what should travel with it?
+
+Download a [Remix kit](skills/bitendo-retro-game-creator/references/model-remix.md) that permits reuse. Keep the credits, animations and beam effects. Turn the model in the standalone example to check the beam stays in place. In your game, decide where the character moves, what it hits and how the buildings react.
+
+## Ask Codex to upload a playtest
+
+<p align="center">
+  <img src="docs/images/launch/codex-en.webp" width="672" alt="A request to upload Catnap through Codex, with its cover on the BitBoy screen">
+</p>
+
+[Catnap](docs/games.md#catnap) tracks each cat on a 9 × 15 board. Even if one cat touches two full rows, you collect it once. Use the built-in Bitendo Publish tools to create a local preview. Rotate a cat on BitBoy, drop it into the gap and check your collection and score.
+
+> Upload this build of Catnap to Bitendo so I can playtest it first.
+
+**Codex A2A uploads** use Bitendo MCP, currently in testing. An upload creates a temporary draft. Claim it on the site and confirm publication to get a public link. Catalog listing has a separate review. Local development, porting and packaging work without MCP.
+
+## Bring Catnap to Xiaohongshu Mini Tools
+
+<p align="center">
+  <img src="docs/images/launch/xiaohongshu-en.webp" width="672" alt="Catnap’s portrait cover beside a playable Xiaohongshu Mini Tool on a phone">
+</p>
+
+Start with the mobile web game, keep the square cat icon and add a 3∶4 portrait cover. Ask Codex to package the game for offline play, then try it on your phone. Can you see the landing spot under your thumb as you rotate? Is the last cat still in your collection when you return to the app?
+
+The [Xiaohongshu Mini Tools guide](skills/bitendo-retro-game-creator/references/xiaohongshu.md) covers platform tools, account authorization, package checks and test uploads. Once you approve the phone preview, you decide when to submit it for review.
+
+## What you take home
+
+- **A playable build.** Get the game entry point, source or rebuild instructions, controls and playtest notes. For a port, keep the original and compare it with a working copy.
+- **English and Chinese editions.** New releases include [localized copy](skills/bitendo-retro-game-creator/references/localization.md) and two independently composed covers by default. Check menus, tutorials and results in each language.
+- **Publishing materials.** Request a local showcase, BitBoy controls and a submission ZIP for each language. The [porting and packaging guide](skills/bitendo-retro-game-creator/references/port.md) covers offline play, pause, focus loss and recovery.
 
 ## Credits
 
-Combines the Bitendo game design and publishing workflows. Includes adapted [sprite-stacking](https://github.com/danielwh2/sprite-stacking) tools and references by Daniel White under the [MIT license](skills/bitendo-retro-game-creator/references/LICENSE-sprite-stacking.txt).
+This skill brings together Bitendo’s game design and publishing tools. Parts of the slicing tools and reference material are adapted from Daniel White’s [sprite-stacking](https://github.com/danielwh2/sprite-stacking) under its [MIT license](skills/bitendo-retro-game-creator/references/LICENSE-sprite-stacking.txt).
+
+<p align="center">
+  <a href="INSTALL.md">Installation</a> &nbsp;·&nbsp; <a href="skills/bitendo-retro-game-creator">Skill files</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/issues">Report an issue</a>
+</p>
