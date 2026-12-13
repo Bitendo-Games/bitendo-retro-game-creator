@@ -8,7 +8,7 @@
 
 A Codex skill for talking about indie games, building a playable first round together and porting existing games to the web and BitBoy. Start with a question as small as *Why does dropping one more teddy bear feel risky?*
 
-| [Rooftop Stacker](docs/games.md#rooftop-stacker) | [TOYKO 2048](docs/games.md#toyko-2048) | [Coffee Timing](docs/games.md#coffee-timing) |
+| [Rooftop Stacker](docs/games.md#rooftop-stacker) | [Tokyo 2048](docs/games.md#tokyo-2048) | [Coffee Timing](docs/games.md#coffee-timing) |
 | --- | --- | --- |
 | ![A teddy bear swings over a green car](docs/images/stack.webp) | ![An isometric city board at sunset](docs/images/city.webp) | ![A drop falling toward a coffee cup](docs/images/coffee.webp) |
 

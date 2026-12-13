@@ -8,7 +8,7 @@
 
 用一个 Codex 技能聊独立游戏、一起做出能重玩的第一局，再把已有作品移植到网页和 BitBoy。可以从一个小问题聊起，比如「车顶再放一只泰迪熊，为什么会让人紧张？」
 
-| [车顶叠叠乐](docs/games.zh-CN.md#车顶叠叠乐) | [TOYKO 2048](docs/games.zh-CN.md#toyko-2048) | [Coffee Timing](docs/games.zh-CN.md#coffee-timing) |
+| [车顶叠叠乐](docs/games.zh-CN.md#车顶叠叠乐) | [Tokyo 2048](docs/games.zh-CN.md#tokyo-2048) | [Coffee Timing](docs/games.zh-CN.md#coffee-timing) |
 | --- | --- | --- |
 | ![吊钩带着泰迪熊在绿色小车上方摆动](docs/images/stack.webp) | ![夕阳下的立体街区棋盘](docs/images/city.webp) | ![咖啡滴正落向杯口](docs/images/coffee.webp) |
 

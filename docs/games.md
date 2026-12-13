@@ -14,11 +14,11 @@ Use cells to detect full rows and cat IDs to collect rewards. Gather the unique 
 
 **Replay check** — Place one cat across two full rows and count it once. Replay the opening clear for 100 row points plus 90 cat points.
 
-## TOYKO 2048
+## Tokyo 2048
 
 ![An isometric shopping district with its management phone on the right](images/city.webp)
 
-**Let the player choose when to take a risk.** The game spells its title TOYKO. Swipe to move shops or hold for about 0.3 seconds and drag to turn the board. After a rotation, map movement to the nearest street axis. Camera movement costs no turns.
+**Let the player choose when to take a risk.** Swipe to move shops or hold for about 0.3 seconds and drag to turn the board. After a rotation, map movement to the nearest street axis. Camera movement costs no turns.
 
 Merges succeed 90% of the time by day and 80% at night. A failed pair stays put and guarantees the next attempt at that tier. If all attempts in a move fail, no new shop spawns. The player can try the same layout again.
 
