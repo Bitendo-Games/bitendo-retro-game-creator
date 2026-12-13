@@ -1,7 +1,7 @@
 ---
 name: bitendo-retro-game-creator
 description: >-
-  Use whenever the user discusses games, mentions an indie game or independent game development, or wants to design, make, playtest, review, remix or port a game. Includes Bitendo Publish, model Remix packaging and extraction, and Xiaohongshu mini-tool delivery. Covers retro and pixel art, sprite stacking, HTML games, Bitendo and BitBoy. For new releases create Chinese and English copy and generate two independent illustrated covers by default. Preserve the original cover for existing Chinese editions. Bitendo MCP uploads are in testing and only create private drafts.
+  Use whenever the user discusses games, mentions an indie game or independent game development, or wants to design, make, playtest, review, remix or port a game. Includes Bitendo Publish, model Remix packaging and extraction, and Xiaohongshu mini-tool delivery. Covers retro and pixel art, sprite stacking, HTML games, Bitendo and BitBoy. For new releases create Chinese and English copy and generate two independent illustrated covers by default. Use the same pixel-art direction for both languages and adapt the composition to the lettering. Bitendo MCP uploads are in testing and only create private drafts.
   用户聊游戏、提及独立游戏或想做游戏时都使用。支持玩法讨论、协作制作、像素建模、试玩迭代、移植到网页和 BitBoy、双语游戏界面、作品页与打包。新作默认交付中英文案和两张独立生成的封面。Bitendo MCP 上传仍在测试，仅创建私密草稿。内置 Bitendo Publish，支持动态模型提取与 Remix、发布更新及小红书小工具适配和上传。
 ---
 
@@ -33,7 +33,7 @@ Respond in the user's language. Match the scope of their request. A mention of a
 
 ## 3 · 移植与交付
 
-- **新游戏默认双语交付。** 用户未另指定时，完成游戏后主动写简体中文和英文的标题、短推荐、介绍、标签和操作文案。按[多语言交付](references/localization.md)分别调用两次生图工具，把各自的标题与画面一起生成。两张封面独立构图，保持角色与美术一致。禁止用色块、标题贴片或叠字遮盖原图。已有游戏的中文页原样使用默认封面，只为缺少的语言单独生图。
+- **新游戏默认双语交付。** 用户未另指定时，完成游戏后主动写简体中文和英文的标题、短推荐、介绍、标签和操作文案。按[多语言交付](references/localization.md)分别调用两次生图工具，把各自的标题与画面一起生成。两张封面独立构图，保持角色与美术一致。禁止用色块、标题贴片或叠字遮盖原图。中英文共用同一套美术标准，中文按汉字字形重新构图。改版时保留原稿，只更新用户要求的语言。
 - 用 scripts/localize.py 从 locales.json 校验封面并生成双语文案清单、作品页和分语言投稿包。逐张检查缩略图与标题，分别核实游戏内部语言。
 - 移植已有项目先读 [移植检查表](references/port.md)。保留原件，在副本完成指定平台的适配。BitBoy 使用 [按键与暂停协议](references/bitboy.md)。参考 [东京街区](references/tokyo-drive.md) 区分整作、可操作部件和独立模型。
 - 要作品页、封面或投稿包时读 [作品资料](references/showcase.md) 和 [打包步骤](references/port.md)。使用内置脚本在本地构建。交付可打开的入口、操作表、源码或重建方式、测试结果、已知差异和未验证项。报告网页、掌机和 ZIP 各自的实际状态。

@@ -10,14 +10,24 @@ For every new game, prepare zh-CN and en together by default without asking the 
 
 ## Two original illustrations · 两张独立封面
 
-1. 先写两套文案。从实机取一帧做视觉参考，锁定主角、动作、画风和色板。按每种语言的题名长度分别安排主体与留白。默认两次独立生图，标题在生成画面时完成。保存原稿，分别导出 cover-zh.png 和 cover-en.png。中文已有默认封面的作品直接复用原文件，英文独立生成。
+1. 先写两套文案。从实机取一帧做视觉参考，锁定主角、动作、画风和色板。按每种语言的题名长度分别安排主体与留白。默认两次独立生图，标题在生成画面时完成。保存原稿，分别导出 cover-zh.png 和 cover-en.png。改版时保留原始文件和未指定的语言版本。只重绘中文时，先读英文定稿的提示词和画面，沿用像素颗粒、场景、动作、光源与色板，按汉字重新构图。
 2. 画面四边铺满，目标 742 × 352 或 1484 × 704，主体和标题远离裁切边。标题与天际线、光线或道具呼应。禁止把翻译贴在成图上，禁止用矩形、牌匾、横幅或不透明底挡住原字或主角。出现拼写错误、重影或遮挡时重新生成该语言的图。没有生图工具时交付提示词并注明缺失，不能把占位图当成成品。
 3. 对照两张原图、卡带缩略图与详情页，逐字核对专名、题名、标点和画面内容。脚本检查重复图像，无法代替视觉检查。每张静态 PNG 及其 RGBA 重编码结果均须在 1 MiB 内。
 
-Example prompts for two separate image generations
+### 中文生图提示词
 
-- 中文版「屋顶邮差」。横幅像素插画，薄暮蓝紫色屋脊，戴橘帽的邮差从右侧跃过天窗，左侧云隙里自然形成清晰的暖黄像素字「屋顶邮差」。只有这四个字，直角满版，无文字底框。
-- English edition “Rooftop Post”. Wide pixel art at blue hour. The same orange-capped courier leaps from a chimney on the left, trailing a cream envelope. Fit the exact words “Rooftop Post” into the open sky on the right in two lines of warm yellow pixel lettering. Full bleed, no panel or other text.
+将下面的共用要求与游戏专属段落合在一起。把方括号替换为实机中能看到的主体与玩法。英文已有定稿时，优先从英文提示词提取专属段落里的场景信息。
+
+> 全新绘制一张中文版复古游戏封面插画。电影感超宽横幅，宽高比 2.11:1，目标 1484 × 704，直角满版，背景延展到四边。精心雕琢的 16 位主机像素画，清晰可见的方形像素簇、阶梯轮廓、鲜明剪影、克制的高光和局部跳色。近景有手感，中景动作一眼看懂，远景有大气透视和细节。避免矢量图感、平滑喷绘和模糊。像设计经典街机卡带那样同时设计游戏字标和画面，标题直接生长在场景的留白中，只有字形自身的描边、像素阴影和微小装饰，字缝仍可见背景。简体中文笔画严谨，保留字腔，缩小到 160 像素宽依然清楚。文字与主体错开，在中央 86% 宽、72% 高的安全区内。禁止横幅、底板、贴纸、招牌、徽章、色块、边框、文字框、遮挡主体、画面上下黑边、UI、水印、额外文字。只画一张完整横向插画。
+
+> 唯一标题“[准确的简体中文题名]”。[字形风格、配色、行数和在留白中的位置]。[主角外观、代表动作和与道具的关系]。[视角、场景地标、光源、近中远景的色彩层次和氛围]。
+
+两到四个汉字优先尝试横排，长标题按语义分行。品牌名、数字和大小写保持作者的拼写。为每个游戏选择能呼应玩法的字形，例如用猫尾收笔或让邮封沿字标飞出去。逐字核对形近字、重复字和专名，例如“八候渡”的“候”、“猫猫方块”的两个“猫”、TOYKO 的 Y 和 K。检查官网卡带、掌机屏幕和详情页三种尺寸。
+
+### 配套示例 · Rooftop Post
+
+- 中文版专属段落。唯一标题“屋顶邮差”，左侧云隙里是暖黄像素字和靛蓝短投影，最后一笔带出白信封的飞行轨迹。右侧戴橘帽的邮差跨过天窗，蓝紫色瓦片映着金色窗光。薄暮的城市天际线逐层退入远方，细小的像素星光照亮屋檐。
+- English edition. Create a full-bleed 2.11:1 retro arcade illustration in detailed 16-bit pixel art. Use crisp pixel clusters, stepped silhouettes and selective highlights. The same orange-capped courier leaps over a skylight on the left, trailing a cream envelope. Golden windows glint on indigo roof tiles at dusk. Fit the exact words “Rooftop Post” in the open sky on the right in two lines of warm yellow pixel lettering with short indigo shadows. Keep the figure and lettering inside the central safe area and legible at cartridge size. No signage, title plates, borders, badges or other text.
 
 ## Build and verify
 
