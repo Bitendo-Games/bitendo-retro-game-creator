@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <strong>Turn a game idea into a playable cartridge</strong>
+  <strong>Build，Play&amp;Remix</strong>
 </p>
 
 <p align="center">
   <a href="INSTALL.md">Install</a> &nbsp;·&nbsp; <a href="docs/games.md">Game notes</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">Play on Bitendo</a>
 </p>
 
-**Retro Game Creator** is a Codex skill for making retro games. Start with a rule as simple as “release to jump,” a set of pixel models, or an HTML game you already play. Try a round in the browser, tune the part that feels off, then turn it into a BitBoy cartridge with cover art, controls and a playable preview.
+**Bitendo is a game console in your browser. Retro Game Creator is the Codex skill for making its cartridges.** Start with an idea, an HTML game or a pixel model you have permission to remix. Build a round with Codex, try it on your phone and add a cover and controls. Once you publish, friends can play straight from the link.
 
 <p align="center">
   <img src="docs/images/launch/cover-en.webp" width="672" alt="BitBoy cartridges for Catnap, Tokyo 2048, and Mr. Bean’s Car">

@@ -5,14 +5,15 @@
 </p>
 
 <p align="center">
-  <strong>把你的游戏点子做成一张能玩的卡带</strong>
+  <strong>每个好点子，插卡就能玩</strong><br>
+  Build，Play&amp;Remix
 </p>
 
 <p align="center">
   <a href="INSTALL.zh-CN.md">安装到 Codex</a> &nbsp;·&nbsp; <a href="docs/games.zh-CN.md">制作手记</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">去 Bitendo 玩</a>
 </p>
 
-**Retro Game Creator** 是一款和你一起做复古游戏的 Codex Skill。你可以从一句「松手就跳」开始，也可以带来画好的像素模型，或一款已经能玩的 HTML 游戏。先在浏览器里玩一局，找到最想改的地方，再把它做成带封面、按键说明和试玩入口的 BitBoy 卡带。
+**Bitendo 是一台开在网页里的游戏机。Retro Game Creator 是帮你做卡带的 Codex Skill。** 带上一个点子、一款 HTML 游戏，或一组获准改作的像素模型，在 Codex 里做出第一局。用手机试试手感，配好封面和按键说明，发布后把链接发给朋友，点开就能玩。
 
 <p align="center">
   <img src="docs/images/launch/cover-zh.webp" width="672" alt="猫猫方块、Tokyo 2048 和憨豆的小车三张 BitBoy 游戏卡带">

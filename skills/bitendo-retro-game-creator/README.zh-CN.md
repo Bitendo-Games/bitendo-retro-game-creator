@@ -5,14 +5,15 @@
 </p>
 
 <p align="center">
-  <strong>把你的游戏点子做成一张能玩的卡带</strong>
+  <strong>每个好点子，插卡就能玩</strong><br>
+  Build，Play&amp;Remix
 </p>
 
 <p align="center">
   <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/README.zh-CN.md">完整图文介绍</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/INSTALL.zh-CN.md">安装指南</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/docs/games.zh-CN.md">制作手记</a>
 </p>
 
-这里是安装到 Codex 的完整 Skill 目录。你可以带着一个点子、像素素材或一款 HTML 游戏开始。先做出能反复试玩的一局，再适配 BitBoy，准备双语封面和投稿包。
+这是 Retro Game Creator 的完整安装目录。用 Codex 把原创小游戏、互动展品或像素模型做成 Bitendo 卡带。你可以先在本地试玩，再准备中英文封面和发布包，也可以把允许改作的模型带进下一款游戏。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/launch/cover-zh.webp" width="672" alt="猫猫方块、Tokyo 2048 和憨豆的小车的 BitBoy 游戏卡带">

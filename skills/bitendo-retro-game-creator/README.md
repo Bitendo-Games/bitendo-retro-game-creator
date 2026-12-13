@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <strong>Turn a game idea into a playable cartridge</strong>
+  <strong>Build，Play&amp;Remix</strong>
 </p>
 
 <p align="center">
   <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/README.md">Overview</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/INSTALL.md">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/docs/games.md">Game notes</a>
 </p>
 
-This folder contains the complete Codex skill. Start with one rule, a pixel model or an HTML game. Play a short round, adapt it for BitBoy and prepare bilingual covers and submission packages.
+This folder contains the complete Retro Game Creator skill for Codex. Turn a game, interactive exhibit or pixel model into a Bitendo cartridge. Playtest locally, prepare English and Chinese covers and release packages, or bring a model licensed for remixing into your next game.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/launch/cover-en.webp" width="672" alt="BitBoy cartridges for Catnap, Tokyo 2048 and Mr. Bean’s Car">
