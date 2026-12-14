@@ -11,7 +11,7 @@ Respond in the user's language. Match the scope of their request. A mention of a
 
 ## Bitendo Publish
 
-- 已有成品可直接从[作品资料](references/showcase.md)开始，按整作、交互部件或模型准备图标、封面、署名、操作表和下载设置。构建作品页用 `scripts/build_page.py`，Issue 投稿包用 `scripts/pack.py`。更新已有作品时先按[草稿流程](references/port.md)核对原作品与当前工具能力。
+- 已有成品可直接从[作品资料](references/showcase.md)开始，按整作、交互部件或模型准备图标、封面、署名、操作表和下载设置。构建作品页用 `scripts/build_page.py`，本地 ZIP 作品包用 `scripts/pack.py`。更新已有作品时先按[草稿流程](references/port.md)核对原作品与当前工具能力。
 - 提取动态模型、交付可复用部件或接入下载件时，读[模型与 Remix](references/model-remix.md)。用 `scripts/model_remix.py` 打包或提取，在第二个项目验证动作、特效和锚点。作品页用 `remixPackage` 单列模型下载。以上功能随本技能分发，无需另装 bitendo-publish。
 
 ## 小红书小工具

@@ -26,7 +26,7 @@
 
 只交付网页可将 bitboy 设为 false。作品页含下载入口，仅供本地预览，不能落实访问控制。若要将下载指向 ZIP，先省略 package，生成适配后的入口并打包，再把生成的 ZIP 文件名填入 package 重建页面，核对入口字节一致。
 
-Issue 格式需要单独的 manifest.json，例如
+ZIP 作品包需要单独的 manifest.json，例如
 
 ```json
 {"title":"屋顶跳跃","description":"看准屋顶间距，起跳越过天窗。","category":"games","layers":1}
@@ -37,13 +37,15 @@ python3 scripts/build_page.py "$RELEASE"
 python3 scripts/pack.py "$RELEASE" "$RELEASE/bitendo-work.zip"
 ```
 
-将 RELEASE 设为发布副本目录。页面构建仅需 Python 标准库。打包另需 Pillow。纯模型可跳过第一步，准备横排 slices.png、manifest.json 和可选 cover.png。分区与限制见 [作品资料](showcase.md)。pack.py 仅读取约定文件，回读校验 ZIP，拒绝覆盖已有输出。它无法证明游戏可离线运行，仍须解包实测。作者未授权公开下载时，不走公开 Issue 投稿。
+将 RELEASE 设为发布副本目录。页面构建仅需 Python 标准库。打包另需 Pillow。纯模型可跳过第一步，准备横排 slices.png、manifest.json 和可选 cover.png。分区与限制见 [作品资料](showcase.md)。pack.py 仅读取约定文件，回读校验 ZIP，拒绝覆盖已有输出。它无法证明游戏可离线运行，仍须解包实测。
+
+GitHub Issues 仅用于反馈技能问题，请勿附上作品包或私密试玩链接。作者可在 [Bitendo 官网](https://bitendo.online/)上传作品原文件和可选封面，生成私密试玩链接后再决定是否发布。
 
 ## Bitendo MCP 上传仍在测试
 
 - 本地制作、移植和打包均无需 MCP。只有用户明确要求上传并允许发送本次文件时，才检查已连接的 Bitendo 服务、目标站点与工具签名。未连接、配置不明或服务无法满足权限要求时交付本地文件，说明限制。
 - 当前测试工具 create_draft 接收 file（本机作品文件路径）、title、description、category、layers 和可选 cover（本机 PNG 路径）。发送 index.html 或 slices.png，封面单列。不要发送 ZIP、工程目录或预览页。先核实 HTML 内是否包含可公开的作者资料。
 - 新版 create_draft 支持 `updateId` 时，更新已有同名同分区作品需核对作者、公开 UUID 和当前版本，传入原 UUID。新作品或单独拆出的部件省略该字段。遇到不支持更新的工具，保留本地成果并告知限制，避免创建重复作品。
-- [动态模型](model-remix.md)含 bitendo.model/1 数据块。确认当前 MCP 支持后可用 models 传入单文件 HTML，Issue 导入器则用 other。静态横排切片使用 models 与实际层数。
+- [动态模型](model-remix.md)含 bitendo.model/1 数据块。确认当前 MCP 支持后可用 models 传入单文件 HTML，本地 ZIP 则用 other。静态横排切片使用 models 与实际层数。
 - 成功时只把私密试玩链接交给作者，测试草稿预期有效 24 小时，实际以服务回执为准。链接含访问凭证，避免写入日志、提交、截图或公共文档。超时且结果不明时先核实已有草稿，避免重复提交。
 - 认领、确认公开和目录审核分别在网站完成。报告已确认的阶段，不承诺自动更新、公开链接或上架。不能以公开投稿代替私密草稿。

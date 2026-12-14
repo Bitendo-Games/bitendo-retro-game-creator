@@ -30,5 +30,5 @@
 1. 运行 `python3 scripts/model_remix.py pack <发布目录>`。它从 viewer.html 重建 index.html 和 <id>-remix.zip。HTML 内的 bitendo-remix JSON 数据块是固定文件名到 Base64 字节的映射。不要传入账户信息或草稿凭证。
 2. 在 page.json 中将 remixPackage 设为生成的 ZIP 文件名。仅在作者允许公开嵌入资料时设置 embedShowcase 为 true。根据作品提供实机截图、图标、封面、署名和控制表。运行 `python3 scripts/build_page.py <发布目录>`。该步骤应在每次 pack 之后重新执行。
 3. 运行 `python3 scripts/model_remix.py extract <下载的HTML或Remix ZIP> <新的空目录路径>`。目标路径必须尚不存在。核对文件哈希、原始署名和渲染要求，审阅脚本后再用离线隔离环境打开 example.html。切勿在站点主页面执行未受信任的投稿脚本。
-4. 仅在作者请求上传时按[草稿流程](port.md)核对目标和授权。支持动态模型的 MCP create_draft 使用 category=models，file 为 index.html，cover 为 PNG。创建和更新都只生成私密草稿。Issue 导入器用 other + index.html 传输。普通 PNG 模型仍使用 models 和实际层数。提交 ZIP 与 Remix ZIP 用不同名称，前者只装 manifest.json、index.html 和可选 cover.png。
+4. 仅在作者请求上传时按[草稿流程](port.md)核对目标和授权。支持动态模型的 MCP create_draft 使用 category=models，file 为 index.html，cover 为 PNG。创建和更新都只生成私密草稿。本地作品包用 other + index.html 传输。普通 PNG 模型仍使用 models 和实际层数。提交 ZIP 与 Remix ZIP 用不同名称，前者只装 manifest.json、index.html 和可选 cover.png。
 5. 获授权且作品已公开后，以未登录访客检查模型页的下载和 Remix 两个入口。抽取实际下载的 ZIP 进入第二个项目，验证位移由宿主决定，模型无底座和背景。更新后检查公开版本号与官网收录记录一致。

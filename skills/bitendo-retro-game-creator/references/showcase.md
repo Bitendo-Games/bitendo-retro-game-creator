@@ -39,5 +39,5 @@
 ## 打包与提交
 
 1. 打包前在独立目录离线打开体验，检查窗口事件、素材和动作。每份作品单独列出入口、模型部件、覆盖的动作与下载设置。完整项目优先使用作者已有的自包含导出。
-2. 以目标端实际支持的包格式为准。现有 Bitendo Issue 导入器接收 ZIP，内含 `manifest.json`（`title` 最多 64 字、`description` 最多 300 字、`category`、`layers`，有标签和网页操作说明时一并写入 `tags` 和 `controls`，掌机键位留在游戏内）、单个作品文件（最多 8 MiB）及可选的 `cover.png`（最多 1 MiB）。`games` 和 `other` 使用自包含 UTF-8 `index.html`；`models` 使用横向 `slices.png`，1–128 层且宽度可整除。将可开合的模型用自包含 HTML 查看器装进 `other`，在标题和介绍中标明它是动态模型。保留可复用的分件数据、枢轴和动作定义内嵌于文件。单个展平 PNG 会丢失动作。
+2. 以目标端实际支持的包格式为准。本地 ZIP 作品包包含 `manifest.json`（`title` 最多 64 字、`description` 最多 300 字、`category`、`layers`，有标签和网页操作说明时一并写入 `tags` 和 `controls`，掌机键位留在游戏内）、单个作品文件（最多 8 MiB）及可选的 `cover.png`（最多 1 MiB）。`games` 和 `other` 使用自包含 UTF-8 `index.html`；`models` 使用横向 `slices.png`，1–128 层且宽度可整除。将可开合的模型用自包含 HTML 查看器装进 `other`，在标题和介绍中标明它是动态模型。保留可复用的分件数据、枢轴和动作定义内嵌于文件。单个展平 PNG 会丢失动作。
 3. 默认把图标、作者资料和实机图文留在 ZIP 旁。只有作者确认将这些资料写入可分发的 HTML 时才设置 `embedShowcase: true`，截图和头像使用 PNG，重建后核对入口大小。详见[打包及 MCP 测试](port.md)。
