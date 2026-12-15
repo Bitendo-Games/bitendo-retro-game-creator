@@ -1,5 +1,6 @@
+<a name="zh-cn"></a>
+
 <p align="center">
-  <a name="zh-cn"></a>
   <a href="https://bitendo.online/?lang=zh"><img src="docs/images/bibi/bitendo.png" width="280" alt="Bitendo"></a>
 </p>
 
@@ -24,22 +25,22 @@
     <td width="25%" align="center" valign="top">
       <a href="https://bitendo.online/play/tokyo-2048?lang=zh"><img src="docs/images/bibi/play.webp" alt="Bibi 从游戏画面里跳出来摘星星"></a><br>
       <strong>打开就玩</strong>
-      <p>滑动街区，合并相同的店铺。你能拼出东京铁塔吗？</p>
+      <p>滑动街区，合并小店。你能拼出东京铁塔吗？</p>
     </td>
     <td width="25%" align="center" valign="top">
       <a href="#install-zh"><img src="docs/images/bibi/install.webp" alt="Bibi 在电脑前安装星星卡带"></a><br>
       <strong>一句话安装 Skill</strong>
-      <p>把指令发给 Codex，装好后一起做款复古小游戏。</p>
+      <p>把指令发给 Codex，一起做款复古小游戏。</p>
     </td>
     <td width="25%" align="center" valign="top">
       <a href="https://bitendo.online/?lang=zh#publish"><img src="docs/images/bibi/publish.webp" alt="Bibi 把卡带投进绿色邮筒"></a><br>
       <strong>做成卡带，发给朋友</strong>
-      <p>把游戏装进卡带。自己先试一局，再发布链接给朋友。</p>
+      <p>把游戏装进卡带，发布后把链接发给朋友。</p>
     </td>
     <td width="25%" align="center" valign="top">
       <a href="https://bitendo.online/play/18840d6c-fe7a-4b91-ab93-d531224998ac?lang=zh"><img src="docs/images/bibi/remix.webp" alt="Bibi 用模型零件组装小船"></a><br>
       <strong>拿去做点新的</strong>
-      <p>把会走路、能喷射激光的哥斯拉放进你自己的游戏。</p>
+      <p>让哥斯拉走进你的游戏，迈步、喷射激光。</p>
     </td>
   </tr>
   <tr>
