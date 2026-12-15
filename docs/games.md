@@ -100,4 +100,4 @@ On BitBoy, A gets the player in and out of the car. After transforming, holding 
 
 ---
 
-These are local production and porting examples. **Bitendo MCP uploads are in testing.** A private draft still requires the author to claim it and confirm publication.
+These examples were built and ported locally. **Bitendo MCP uploads are now available.** Connect Bitendo MCP to upload a private draft from Codex. The creator signs in to claim it and decides when to publish.

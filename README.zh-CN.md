@@ -110,7 +110,7 @@ https://github.com/Bitendo-Games/bitendo-retro-game-creator/tree/main/skills/bit
 
 > 把这个版本的《猫猫方块》上传到 Bitendo，先给我试玩。
 
-**Bitendo MCP 上传仍在测试。** Codex 会先创建临时试玩草稿。作者在网站认领并确认公开后，才会有公开分享链接。目录收录另行审核。本地制作、移植和打包均可独立完成。
+**Bitendo MCP 上传已可用。** 连接 Bitendo MCP 后，你可以让 Codex 上传新作或为已有作品提交新版。打开返回的私密链接试玩，登录 Bitendo 认领草稿。确认发布后，新作才会获得公开链接，已有作品的原链接才会切换到新版。目录收录另行审核。
 
 ## 把猫猫方块带到小红书小工具
 

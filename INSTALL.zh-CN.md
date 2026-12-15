@@ -40,7 +40,7 @@ https://github.com/Bitendo-Games/bitendo-retro-game-creator/tree/main/skills/bit
 | [四视图切片和关节模型](skills/bitendo-retro-game-creator/references/sprite-stacking.md) | Pillow 和 NumPy |
 | [适配小红书小工具](skills/bitendo-retro-game-creator/references/xiaohongshu.md) | 小红书官方开发工具，上传调试时还需账号授权 |
 
-本地试玩、移植和打包无需连接 Bitendo MCP。试传功能仍在测试，上传后会创建临时草稿。作者认领并确认公开后才能公开分享。
+**Bitendo MCP 上传已可用。** 本地试玩、移植和打包无需连接 MCP。要通过 Codex 上传，请另行连接 Bitendo MCP，确认工具列表中有 `create_draft`。上传后打开私密链接试玩，登录认领并确认发布后再分享公开链接。
 
 ## 常见问题
 

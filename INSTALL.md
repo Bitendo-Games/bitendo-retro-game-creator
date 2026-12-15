@@ -40,7 +40,7 @@ Open the game and try a short press and a long one. Can you reach the next roof?
 | [Slice four views or articulate a model](skills/bitendo-retro-game-creator/references/sprite-stacking.md) | Pillow and NumPy |
 | [Prepare a Xiaohongshu Mini Tool](skills/bitendo-retro-game-creator/references/xiaohongshu.md) | Official platform tools and account authorization for test uploads |
 
-You can playtest, port and package locally without Bitendo MCP. Uploads are in testing and create temporary drafts. The creator claims the draft and confirms publication before sharing a public link.
+**Bitendo MCP uploads are now available.** You can playtest, port and package locally without MCP. To upload from Codex, connect Bitendo MCP separately and check that `create_draft` is available. Open the private link to playtest, then sign in, claim the draft and confirm publication before sharing the public link.
 
 ## Common questions
 

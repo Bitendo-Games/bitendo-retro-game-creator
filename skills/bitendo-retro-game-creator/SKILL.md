@@ -1,8 +1,8 @@
 ---
 name: bitendo-retro-game-creator
 description: >-
-  Use whenever the user discusses games, mentions an indie game or independent game development, or wants to design, make, playtest, review, remix or port a game. Includes Bitendo Publish, model Remix packaging and extraction, and Xiaohongshu mini-tool delivery. Covers retro and pixel art, sprite stacking, HTML games, Bitendo and BitBoy. For new releases create Chinese and English copy and generate two independent illustrated covers by default. Use the same pixel-art direction for both languages and adapt the composition to the lettering. Bitendo MCP uploads are in testing and only create private drafts.
-  用户聊游戏、提及独立游戏或想做游戏时都使用。支持玩法讨论、协作制作、像素建模、试玩迭代、移植到网页和 BitBoy、双语游戏界面、作品页与打包。新作默认交付中英文案和两张独立生成的封面。Bitendo MCP 上传仍在测试，仅创建私密草稿。内置 Bitendo Publish，支持动态模型提取与 Remix、发布更新及小红书小工具适配和上传。
+  Use whenever the user discusses games, mentions an indie game or independent game development, or wants to design, make, playtest, review, remix or port a game. Includes Bitendo Publish, model Remix packaging and extraction, and Xiaohongshu mini-tool delivery. Covers retro and pixel art, sprite stacking, HTML games, Bitendo and BitBoy. For new releases create Chinese and English copy and generate two independent illustrated covers by default. Use the same pixel-art direction for both languages and adapt the composition to the lettering. Bitendo MCP supports private draft uploads for new projects and updates.
+  用户聊游戏、提及独立游戏或想做游戏时都使用。支持玩法讨论、协作制作、像素建模、试玩迭代、移植到网页和 BitBoy、双语游戏界面、作品页与打包。新作默认交付中英文案和两张独立生成的封面。Bitendo MCP 已支持上传新作和新版，上传后生成私密草稿。内置 Bitendo Publish，支持动态模型提取与 Remix、发布更新及小红书小工具适配和上传。
 ---
 
 # Bitendo-Retro Game Creator
@@ -37,4 +37,4 @@ Respond in the user's language. Match the scope of their request. A mention of a
 - 用 scripts/localize.py 从 locales.json 校验封面并生成双语文案清单、作品页和分语言投稿包。逐张检查缩略图与标题，分别核实游戏内部语言。
 - 移植已有项目先读 [移植检查表](references/port.md)。保留原件，在副本完成指定平台的适配。BitBoy 使用 [按键与暂停协议](references/bitboy.md)。参考 [东京街区](references/tokyo-drive.md) 区分整作、可操作部件和独立模型。
 - 要作品页、封面或投稿包时读 [作品资料](references/showcase.md) 和 [打包步骤](references/port.md)。使用内置脚本在本地构建。交付可打开的入口、操作表、源码或重建方式、测试结果、已知差异和未验证项。报告网页、掌机和 ZIP 各自的实际状态。
-- **MCP 上传测试中。** 默认本地交付。仅在用户明确授权上传这份作品时按 [草稿流程](references/port.md) 核对实际工具与目标。私密草稿、作者认领、公开发布和目录收录分别确认。不可用时交付本地文件，保留访问限制。不要将私密链接写入仓库或公开页面。
+- **Bitendo MCP 上传已可用。** 默认本地交付。仅在用户明确授权上传这份作品时按 [草稿流程](references/port.md) 核对实际工具与目标。私密草稿、作者认领、公开发布和目录收录分别确认。不可用时交付本地文件，保留访问限制。不要将私密链接写入仓库或公开页面。

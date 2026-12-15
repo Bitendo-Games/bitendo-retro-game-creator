@@ -110,7 +110,7 @@ https://github.com/Bitendo-Games/bitendo-retro-game-creator/tree/main/skills/bit
 
 > 把这个版本的《猫猫方块》上传到 Bitendo，先给我试玩。
 
-**Bitendo MCP 上传仍在测试。** Codex 会先创建临时试玩草稿。作者在网站认领并确认公开后，才会有公开分享链接。目录收录另行审核。本地制作、移植和打包均可独立完成。
+**Bitendo MCP 上传已可用。** 连接 Bitendo MCP 后，你可以让 Codex 上传新作或为已有作品提交新版。打开返回的私密链接试玩，登录 Bitendo 认领草稿。确认发布后，新作才会获得公开链接，已有作品的原链接才会切换到新版。目录收录另行审核。
 
 ## 把猫猫方块带到小红书小工具
 
@@ -252,7 +252,7 @@ Download a [Remix kit](skills/bitendo-retro-game-creator/references/model-remix.
 
 > Upload this build of Catnap to Bitendo so I can playtest it first.
 
-**Codex A2A uploads** use Bitendo MCP, currently in testing. An upload creates a temporary draft. Claim it on the site and confirm publication to get a public link. Catalog listing has a separate review. Local development, porting and packaging work without MCP.
+**Bitendo MCP uploads are now available.** Connect Bitendo MCP and ask Codex to upload a new game or an update. Open the private link to playtest, then sign in to Bitendo and claim the draft. When you confirm publication, a new game gets a public link or an existing link switches to the new version. Catalog listing goes through a separate review.
 
 ## Bring Catnap to Xiaohongshu Mini Tools
 
