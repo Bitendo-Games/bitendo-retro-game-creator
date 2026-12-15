@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">Skill overview</a> &nbsp;·&nbsp; <a href="docs/games.md">Making seven games</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/issues">Report an issue</a>
+  <a href="README.md#english">Skill overview</a> &nbsp;·&nbsp; <a href="docs/games.md">Making seven games</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/issues">Report an issue</a>
 </p>
 
 ## Ask Codex to install the skill
@@ -51,5 +51,5 @@ You can playtest, port and package locally without Bitendo MCP. Uploads are in t
 **Where are the examples?** [Making seven games](docs/games.md) pairs screenshots and design decisions with replay checks. The original projects maintain their game source and playable files.
 
 <p align="center">
-  <a href="README.md">Skill overview</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">Play on Bitendo</a>
+  <a href="README.md#english">Skill overview</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">Play on Bitendo</a>
 </p>

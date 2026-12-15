@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="../README.zh-CN.md">Skill 介绍</a> &nbsp;·&nbsp; <a href="../INSTALL.zh-CN.md">安装指南</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">去 Bitendo 玩游戏</a>
+  <a href="../README.md#zh-cn">Skill 介绍</a> &nbsp;·&nbsp; <a href="../INSTALL.zh-CN.md">安装指南</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">去 Bitendo 玩游戏</a>
 </p>
 
 从猫咪身体怎样消除，到掌机上怎样只用一个键控制多种动作，每一篇都选了一条会影响玩家判断的规则。图为本地版本的实机截图，下面的复测方法可以直接用在下一轮共创中。

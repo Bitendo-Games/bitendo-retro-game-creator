@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="../README.md">Skill overview</a> &nbsp;·&nbsp; <a href="../INSTALL.md">Installation</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">Play on Bitendo</a>
+  <a href="../README.md#english">Skill overview</a> &nbsp;·&nbsp; <a href="../INSTALL.md">Installation</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">Play on Bitendo</a>
 </p>
 
 What happens when one cat spans two full rows? Which part of a tower tips first? Each note follows one design decision from the player's first input to a specific replay check. The screenshots come from local builds.

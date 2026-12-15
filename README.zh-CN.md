@@ -1,19 +1,63 @@
+<p align="center">
+  <a name="zh-cn"></a>
+  <a href="https://bitendo.online/?lang=zh"><img src="docs/images/bibi/bitendo.png" width="280" alt="Bitendo"></a>
+</p>
+
 <h1 align="center">Bitendo · Retro Game&nbsp;Creator</h1>
 
 <p align="center">
-  <a href="README.md">English</a> &nbsp;·&nbsp; <strong><a href="README.zh-CN.md">简体中文</a></strong>
+  <strong>简体中文</strong> &nbsp;·&nbsp; <a href="README.md#english">English</a>
 </p>
+
+<p align="center"><strong>Build, Play &amp; Remix</strong></p>
 
 <p align="center">
-  <strong>每个好点子，插卡就能玩</strong><br>
-  Build，Play&amp;Remix
+  <a href="INSTALL.zh-CN.md">安装到 Codex</a> &nbsp;·&nbsp; <a href="docs/games.zh-CN.md">制作手记</a> &nbsp;·&nbsp; <a href="https://bitendo.online/?lang=zh">去 Bitendo 玩</a>
 </p>
 
-<p align="center">
-  <a href="INSTALL.zh-CN.md">安装到 Codex</a> &nbsp;·&nbsp; <a href="docs/games.zh-CN.md">制作手记</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">去 Bitendo 玩</a>
-</p>
+**Bitendo 是一台开在网页里的游戏机。** Retro Game Creator 是帮你做卡带的 Codex Skill。你可以从一个点子开始，也可以带上已有的 HTML 游戏或获准改作的像素模型。朋友点开链接，就能在手机或电脑上玩。
 
-**Bitendo 是一台开在网页里的游戏机。Retro Game Creator 是帮你做卡带的 Codex Skill。** 带上一个点子、一款 HTML 游戏，或一组获准改作的像素模型，在 Codex 里做出第一局。用手机试试手感，配好封面和按键说明，发布后把链接发给朋友，点开就能玩。
+<h2 align="center">每一个脑洞，插卡就能玩</h2>
+
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <a href="https://bitendo.online/play/tokyo-2048?lang=zh"><img src="docs/images/bibi/play.webp" alt="Bibi 从游戏画面里跳出来摘星星"></a><br>
+      <strong>打开就玩</strong>
+      <p>滑动街区，合并相同的店铺。你能拼出东京铁塔吗？</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="#install-zh"><img src="docs/images/bibi/install.webp" alt="Bibi 在电脑前安装星星卡带"></a><br>
+      <strong>一句话安装 Skill</strong>
+      <p>把指令发给 Codex，装好后一起做款复古小游戏。</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://bitendo.online/?lang=zh#publish"><img src="docs/images/bibi/publish.webp" alt="Bibi 把卡带投进绿色邮筒"></a><br>
+      <strong>做成卡带，发给朋友</strong>
+      <p>把游戏装进卡带。自己先试一局，再发布链接给朋友。</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://bitendo.online/play/18840d6c-fe7a-4b91-ab93-d531224998ac?lang=zh"><img src="docs/images/bibi/remix.webp" alt="Bibi 用模型零件组装小船"></a><br>
+      <strong>拿去做点新的</strong>
+      <p>把会走路、能喷射激光的哥斯拉放进你自己的游戏。</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://bitendo.online/play/tokyo-2048?lang=zh">试玩 Tokyo 2048&nbsp;↗</a></td>
+    <td align="center"><a href="#install-zh">查看安装指令&nbsp;↗</a></td>
+    <td align="center"><a href="https://bitendo.online/?lang=zh#publish">发布我的作品&nbsp;↗</a></td>
+    <td align="center"><a href="https://bitendo.online/play/18840d6c-fe7a-4b91-ab93-d531224998ac?lang=zh">下载哥斯拉模型&nbsp;↗</a></td>
+  </tr>
+</table>
+
+<a name="install-zh"></a>
+
+**复制这条指令，发给 Codex**
+
+```text
+请从以下 GitHub 目录安装 bitendo-retro-game-creator，若已安装请告诉我。
+https://github.com/Bitendo-Games/bitendo-retro-game-creator/tree/main/skills/bitendo-retro-game-creator
+```
 
 <p align="center">
   <img src="docs/images/launch/cover-zh.webp" width="672" alt="猫猫方块、Tokyo 2048 和憨豆的小车三张 BitBoy 游戏卡带">
@@ -90,3 +134,5 @@
 <p align="center">
   <a href="INSTALL.zh-CN.md">安装指南</a> &nbsp;·&nbsp; <a href="skills/bitendo-retro-game-creator">Skill 目录</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/issues">反馈问题</a>
 </p>
+
+<p align="center"><a href="#zh-cn">回到中文开头 ↑</a></p>

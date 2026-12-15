@@ -1,18 +1,138 @@
+<p align="center">
+  <a name="zh-cn"></a>
+  <a href="https://bitendo.online/?lang=zh"><img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/bibi/bitendo.png" width="280" alt="Bitendo"></a>
+</p>
+
 <h1 align="center">Bitendo · Retro Game&nbsp;Creator</h1>
 
 <p align="center">
-  <strong><a href="README.md">English</a></strong> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a>
+  <strong>简体中文</strong> &nbsp;·&nbsp; <a href="#english">English</a>
 </p>
 
-<p align="center">
-  <strong>Build，Play&amp;Remix</strong>
-</p>
+<p align="center"><strong>Build, Play &amp; Remix</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/README.md">Overview</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/INSTALL.md">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/docs/games.md">Game notes</a>
+  <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/INSTALL.zh-CN.md">安装到 Codex</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/README.md#zh-cn">完整图文介绍</a> &nbsp;·&nbsp; <a href="https://bitendo.online/?lang=zh">去 Bitendo 玩</a>
+</p>
+
+这是 Retro Game Creator 的完整安装目录。用 Codex 把原创小游戏、互动展品或像素模型做成 Bitendo 卡带。你可以先在本地试玩，再准备中英文封面和发布包，也可以把允许改作的模型带进下一款游戏。
+
+<h2 align="center">每一个脑洞，插卡就能玩</h2>
+
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <a href="https://bitendo.online/play/tokyo-2048?lang=zh"><img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/bibi/play.webp" alt="Bibi 从游戏画面里跳出来摘星星"></a><br>
+      <strong>打开就玩</strong>
+      <p>滑动街区，合并相同的店铺。你能拼出东京铁塔吗？</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="#install-zh"><img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/bibi/install.webp" alt="Bibi 在电脑前安装星星卡带"></a><br>
+      <strong>一句话安装 Skill</strong>
+      <p>把指令发给 Codex，装好后一起做款复古小游戏。</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://bitendo.online/?lang=zh#publish"><img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/bibi/publish.webp" alt="Bibi 把卡带投进绿色邮筒"></a><br>
+      <strong>做成卡带，发给朋友</strong>
+      <p>把游戏装进卡带。自己先试一局，再发布链接给朋友。</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://bitendo.online/play/18840d6c-fe7a-4b91-ab93-d531224998ac?lang=zh"><img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/bibi/remix.webp" alt="Bibi 用模型零件组装小船"></a><br>
+      <strong>拿去做点新的</strong>
+      <p>把会走路、能喷射激光的哥斯拉放进你自己的游戏。</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://bitendo.online/play/tokyo-2048?lang=zh">试玩 Tokyo 2048&nbsp;↗</a></td>
+    <td align="center"><a href="#install-zh">查看安装指令&nbsp;↗</a></td>
+    <td align="center"><a href="https://bitendo.online/?lang=zh#publish">发布我的作品&nbsp;↗</a></td>
+    <td align="center"><a href="https://bitendo.online/play/18840d6c-fe7a-4b91-ab93-d531224998ac?lang=zh">下载哥斯拉模型&nbsp;↗</a></td>
+  </tr>
+</table>
+
+<a name="install-zh"></a>
+
+**复制这条指令，发给 Codex**
+
+```text
+请从以下 GitHub 目录安装 bitendo-retro-game-creator，若已安装请告诉我。
+https://github.com/Bitendo-Games/bitendo-retro-game-creator/tree/main/skills/bitendo-retro-game-creator
+```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/launch/cover-zh.webp" width="672" alt="猫猫方块、Tokyo 2048 和憨豆的小车的 BitBoy 游戏卡带">
+</p>
+
+> $bitendo-retro-game-creator 用我的像素小店做一个合成游戏。先做 4 × 4 棋盘，让我试一次合成和重开。
+
+<p align="center">
+  <a href="SKILL.md">技能说明</a> &nbsp;·&nbsp; <a href="references/model-remix.md">Remix</a> &nbsp;·&nbsp; <a href="references/bitboy.md">BitBoy</a> &nbsp;·&nbsp; <a href="references/xiaohongshu.md">小红书小工具</a>
+</p>
+
+<p align="center"><a href="#zh-cn">回到中文开头 ↑</a></p>
+
+---
+
+<p align="center">
+  <a name="english"></a>
+  <a href="https://bitendo.online/?lang=en"><img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/bibi/bitendo.png" width="280" alt="Bitendo"></a>
+</p>
+
+<h1 align="center">Bitendo · Retro Game&nbsp;Creator</h1>
+
+<p align="center">
+  <a href="#zh-cn">简体中文</a> &nbsp;·&nbsp; <strong>English</strong>
+</p>
+
+<p align="center"><strong>Build, Play &amp; Remix</strong></p>
+
+<p align="center">
+  <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/INSTALL.md">Install in Codex</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/README.md#english">Full guide</a> &nbsp;·&nbsp; <a href="https://bitendo.online/?lang=en">Play on Bitendo</a>
 </p>
 
 This folder contains the complete Retro Game Creator skill for Codex. Turn a game, interactive exhibit or pixel model into a Bitendo cartridge. Playtest locally, prepare English and Chinese covers and release packages, or bring a model licensed for remixing into your next game.
+
+<h2 align="center">Every great idea is a cartridge away</h2>
+
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <a href="https://bitendo.online/play/tokyo-2048?lang=en"><img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/bibi/play.webp" alt="Bibi leaps out of a game to catch a star"></a><br>
+      <strong>Jump right in</strong>
+      <p>Swipe to merge shops. Can you build Tokyo Tower?</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="#install-en"><img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/bibi/install.webp" alt="Bibi installs a star cartridge on a laptop"></a><br>
+      <strong>Install the skill</strong>
+      <p>Ask Codex to add the skill and make a retro game with you.</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://bitendo.online/?lang=en#publish"><img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/bibi/publish.webp" alt="Bibi slips a cartridge into a green mailbox"></a><br>
+      <strong>Share a game</strong>
+      <p>Test your game, publish it and send a link to a friend.</p>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://bitendo.online/play/18840d6c-fe7a-4b91-ab93-d531224998ac?lang=en"><img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/bibi/remix.webp" alt="Bibi assembles a boat from model parts"></a><br>
+      <strong>Remix a model</strong>
+      <p>Give Godzilla a new city to roam, laser beam and all.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://bitendo.online/play/tokyo-2048?lang=en">Play Tokyo 2048&nbsp;↗</a></td>
+    <td align="center"><a href="#install-en">Get the prompt&nbsp;↗</a></td>
+    <td align="center"><a href="https://bitendo.online/?lang=en#publish">Publish a game&nbsp;↗</a></td>
+    <td align="center"><a href="https://bitendo.online/play/18840d6c-fe7a-4b91-ab93-d531224998ac?lang=en">Get the model&nbsp;↗</a></td>
+  </tr>
+</table>
+
+<a name="install-en"></a>
+
+**Copy this prompt into Codex**
+
+```text
+Install the Bitendo skill from this folder. Check for an existing installation first.
+https://github.com/Bitendo-Games/bitendo-retro-game-creator/tree/main/skills/bitendo-retro-game-creator
+```
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Bitendo-Games/bitendo-retro-game-creator/main/docs/images/launch/cover-en.webp" width="672" alt="BitBoy cartridges for Catnap, Tokyo 2048 and Mr. Bean’s Car">
@@ -23,3 +143,5 @@ This folder contains the complete Retro Game Creator skill for Codex. Turn a gam
 <p align="center">
   <a href="SKILL.md">Skill instructions</a> &nbsp;·&nbsp; <a href="references/model-remix.md">Remix</a> &nbsp;·&nbsp; <a href="references/bitboy.md">BitBoy</a> &nbsp;·&nbsp; <a href="references/xiaohongshu.md">Xiaohongshu</a>
 </p>
+
+<p align="center"><a href="#english">Back to English ↑</a></p>

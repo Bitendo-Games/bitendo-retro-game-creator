@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="README.zh-CN.md">Skill 介绍</a> &nbsp;·&nbsp; <a href="docs/games.zh-CN.md">七款游戏制作手记</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/issues">反馈问题</a>
+  <a href="README.md#zh-cn">Skill 介绍</a> &nbsp;·&nbsp; <a href="docs/games.zh-CN.md">七款游戏制作手记</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/issues">反馈问题</a>
 </p>
 
 ## 让 Codex 安装
@@ -51,5 +51,5 @@ https://github.com/Bitendo-Games/bitendo-retro-game-creator/tree/main/skills/bit
 **哪里能看到完整例子？** [七款游戏制作手记](docs/games.zh-CN.md)包含实机截图、设计取舍和复测方法。各游戏的源码与可玩文件由原项目维护。
 
 <p align="center">
-  <a href="README.zh-CN.md">Skill 介绍</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">去 Bitendo 玩游戏</a>
+  <a href="README.md#zh-cn">Skill 介绍</a> &nbsp;·&nbsp; <a href="https://bitendo.online/">去 Bitendo 玩游戏</a>
 </p>
