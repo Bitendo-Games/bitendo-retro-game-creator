@@ -67,6 +67,28 @@ class PublishTest(unittest.TestCase):
                 self.assertEqual(json.loads(archive.read("manifest.json"))["category"], "other")
                 self.assertEqual(archive.read("index.html"), (out / "index.html").read_bytes())
             self.tool("model_remix", "extract", out / "index.html", out / "extracted")
+            uploaded = out / "bitendo-upload.html"
+            self.tool("model_remix", "extract", uploaded, out / "upload-extracted")
+            self.assertEqual(self.card(uploaded)["category"], "other")
+
+    def card(self, path):
+        marker = '<script type="application/json" id="bitendo-showcase">'
+        text = path.read_text(encoding="utf8")
+        self.assertEqual(text.count(marker), 1)
+        return json.loads(text.split(marker)[1].split("</script>")[0])
+
+    def test_upload_html(self):
+        title = "Hello </script>!"
+        original = "<body><canvas></canvas></body>"
+        (self.root / "index.html").write_text(original)
+        (self.root / "manifest.json").write_text(json.dumps(dict(title=title, description="Demo", category="games")))
+        self.tool("pack", ".", "upload.html")
+        card = self.card(self.root / "upload.html")
+        self.assertEqual(card["title"], title)
+        self.assertTrue(card["cover"].startswith("data:image/png;base64,"))
+        self.assertEqual((self.root / "index.html").read_text(), original)
+        (self.root / "cover.png").unlink()
+        self.tool("pack", ".", "missing.html", valid=False)
 
     def test_bitboy(self):
         (self.root / "index.html").write_text("<body><canvas></canvas></body>")

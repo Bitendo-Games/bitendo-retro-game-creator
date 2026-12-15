@@ -1,6 +1,7 @@
-"""Build a local Bitendo Issue archive. No uploads. Requires Pillow."""
+"""Build a standalone upload HTML or a local ZIP. No uploads. Requires Pillow."""
 
 import argparse
+import base64
 import io
 import json
 import re
@@ -94,6 +95,34 @@ def unpack(data):
         return meta, raw, cover
 
 
+def upload_html(meta, raw, cover):
+    """Extend the inert showcase block, keeping the original playable HTML intact."""
+    if meta["category"] == "models" or meta["layers"] != 1:
+        raise ValueError("HTML 上传只支持单文件游戏或交互模型。PNG 切片请通过 MCP 上传。")
+    if not cover:
+        raise ValueError("完整 HTML 需要 cover.png")
+    html = raw.decode("utf-8-sig")
+    marker = '<script type="application/json" id="bitendo-showcase">'
+    if html.count(marker) > 1:
+        raise ValueError("重复的 bitendo-showcase")
+    before, found, tail = html.partition(marker)
+    details = {}
+    if found:
+        payload, close, after = tail.partition("</script>")
+        details = json.loads(payload)
+        if not close or not isinstance(details, dict) or details.get("version") != 1:
+            raise ValueError("无效的 bitendo-showcase")
+    else:
+        end = html.lower().rfind("</body>")
+        before, after = (html, "") if end < 0 else (html[:end], html[end:])
+    details.update(meta, version=1, cover="data:image/png;base64," + base64.b64encode(cover).decode("ascii"))
+    payload = json.dumps(details, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+    result = (before + marker + payload + "</script>" + after).encode("utf-8")
+    if len(result) > 8 * MIB:
+        raise ValueError("内嵌封面后超过 8 MiB，请压缩素材后重试。")
+    return result
+
+
 def pack(directory, output):
     def read(name, limit):
         path = directory / name
@@ -124,7 +153,9 @@ def pack(directory, output):
     raw = buffer.getvalue()
     if len(raw) > 10 * MIB:
         raise ValueError("Archive exceeds 10 MiB")
-    unpack(raw)
+    meta, entry, cover = unpack(raw)
+    if output.suffix.lower() in (".html", ".htm"):
+        raw = upload_html(meta, entry, cover)
     with output.open("xb") as handle:
         handle.write(raw)
 

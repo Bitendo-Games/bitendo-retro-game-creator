@@ -8,6 +8,10 @@
 4. 网页触控沿用原方案。要求掌机时按 [BitBoy](bitboy.md) 接入 4∶3 屏幕。方向键以外的动作逐个绑定。桥接脚本会向 window 派发键盘事件，依赖 document、实体按键可信标记或专属手势的游戏要用 bitboy:key 直接调用动作。游戏自己处理 bitboy:state 中的暂停与恢复。
 5. 在断网的浏览器与限制为 allow-scripts 的 iframe 分别跑入口。对比基准局的开局、一次成功、失败与重试。检查帮助、后台恢复时按键已释放，介绍页返回后进度仍在。记录具体视口、输入和未测平台。只有实测通过的版本才标成已移植。
 
+## 官网单文件上传
+
+官网上传使用 `bitendo-upload.html`。从含 `index.html`、`manifest.json`、`cover.png` 的发布副本执行 `python3 scripts/pack.py "$RELEASE" "$RELEASE/bitendo-upload.html"`。也可用 localize.py 直接生成各语言的上传文件。保留原入口与 ZIP。文件中唯一的 `bitendo-showcase` JSON 含 version 1、title、description、category（games 或 other）、layers 1 和 PNG data URL 格式的 cover。总大小不超过 8 MiB，静态封面不超过 1 MiB，宽高均不超过 2048 像素。该文件本身可离线打开。先检查自动读取的名称、介绍和封面，再生成私密草稿并登录认领。PNG 切片条可走 MCP。
+
 ## 本地构建
 
 新游戏先按[多语言交付](localization.md)准备中英文案和独立封面，用 scripts/localize.py 一次构建两个版本。以下命令用于单个版本或指定单语交付。
@@ -39,7 +43,7 @@ python3 scripts/pack.py "$RELEASE" "$RELEASE/bitendo-work.zip"
 
 将 RELEASE 设为发布副本目录。页面构建仅需 Python 标准库。打包另需 Pillow。纯模型可跳过第一步，准备横排 slices.png、manifest.json 和可选 cover.png。分区与限制见 [作品资料](showcase.md)。pack.py 仅读取约定文件，回读校验 ZIP，拒绝覆盖已有输出。它无法证明游戏可离线运行，仍须解包实测。
 
-GitHub Issues 仅用于反馈技能问题，请勿附上作品包或私密试玩链接。作者可在 [Bitendo 官网](https://bitendo.online/)上传作品原文件和可选封面，生成私密试玩链接后再决定是否发布。
+GitHub Issues 仅用于反馈技能问题，请勿附上作品包或私密试玩链接。作者可在 [Bitendo 官网](https://bitendo.online/)上传上述完整 HTML，生成私密试玩链接后再决定是否发布。
 
 ## Bitendo MCP 上传
 

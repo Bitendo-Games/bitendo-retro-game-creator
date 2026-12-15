@@ -135,6 +135,7 @@ def edition(source, target, lang, record, languages):
     manifest.update(category=category, layers=1)
     write("manifest.json", manifest)
     pack(target, target / "bitendo-work.zip")
+    pack(target, target / "bitendo-upload.html")
     data["package"] = "bitendo-work.zip"
     write("page.json", data)
     labels = {} if lang.startswith("zh") else dict(EN)
