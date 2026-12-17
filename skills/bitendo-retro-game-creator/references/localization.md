@@ -1,10 +1,10 @@
 # Localized game releases · 多语言交付
 
-For every new game, prepare zh-CN and en together by default without asking the creator to opt in. Follow the user's chosen languages. Deliver the text, cover previews and runnable files, with the tested languages listed separately.
+For a finished new game entering release preparation, prepare zh-CN and en together by default without asking the creator to opt in. Follow the user's chosen languages. Deliver the text, cover previews and runnable files, with the tested languages listed separately.
 
 ## Write for each audience
 
-1. 从实际可玩的版本提取目标、第一步操作、成功或失败的反馈与重试方式。核对名称、人物、数字、分区、作者和授权。保留原作字标的拼写。对每种语言分别写一句短推荐、64 字以内的标题、300 字以内的介绍、标签、网页操作、掌机说明和相册文字。英语用自然动词和短句。统一货币、单位、复数与标点。
+1. 从实际可玩的版本提取目标、第一步操作、成功或失败的反馈与重试方式。核对名称、人物、数字、分区、作者和授权。保留原作字标的拼写。对每种语言分别写一句短推荐、64 字以内的标题、300 字以内的介绍、标签、网页操作和相册文字。仅在适配 BitBoy 时写掌机说明。英语用自然动词和短句。统一货币、单位、复数与标点。
 2. 为每个语言版本准备独立游戏入口，或在支持国际化的原作里设置启动语言。逐项处理菜单、画布文字、动态数值、图鉴、教程、暂停、音量、结算、失败、重试和读屏标签。沿用原存档键和计分规则。禁止改写程序标识符与玩家输入。使用游戏内字典和参数化整句。仅有介绍的译稿时标明游戏界面仍为原语言。
 3. 每个版本从对应语言的实机截取图文。保留作者名和键码。掌机控制字段的键名仍按 BitBoy 协议使用方向键、A、B 等，翻译说明值。
 
@@ -42,7 +42,7 @@ For every new game, prepare zh-CN and en together by default without asking the 
 
 Run `python3 scripts/localize.py SOURCE NEW_OUTPUT` with Pillow installed. Review copy and cover thumbnails together in RELEASE.md. The script expects both zh-CN and en by default. Use --languages ja en or --languages en for a different requested set. Each language gets a standalone index.html, cover.png, linked showcase and creator pages, a manifest and a validated ZIP. Optional fields include tags, author, authorAvatar, screenshots, icon, embedShowcase and bitboy.js / bitboy.css. Use PNG screenshots. The generated page interface defaults to Chinese for zh and English for others. For another language, supply a ui object mapping the Chinese keys in scripts/localize.py to localized labels. It does not translate gameplay code.
 
-在断网环境逐一切换作品页和作者页，查看窄屏、BitBoy 帮助、完整首局与下载包。确认中文和英文相册、控制键、封面、标题相互对应。ZIP 为本地可下载交付物，禁止给仅限在线体验的版本启用公开下载。
+在断网环境逐一切换作品页和作者页，查看窄屏、完整首局与下载包。适配了 BitBoy 的版本还要检查掌机帮助。确认中文和英文相册、控制键、封面、标题相互对应。ZIP 为本地可下载交付物，禁止给仅限在线体验的版本启用公开下载。
 
 通过 Bitendo MCP 上传时，每份草稿只提交一个语言版本的作品文件和对应封面。先确认作者授权上传的语言版本。多份草稿不会自动合并成同一作品的多语言版本。
 

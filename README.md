@@ -16,7 +16,7 @@
   <a href="INSTALL.zh-CN.md">安装到 Codex</a> &nbsp;·&nbsp; <a href="docs/games.zh-CN.md">制作手记</a> &nbsp;·&nbsp; <a href="https://bitendo.online/?lang=zh">去 Bitendo 玩</a>
 </p>
 
-**Bitendo 是一台开在网页里的游戏机。** Retro Game Creator 是帮你做卡带的 Codex Skill。你可以从一个点子开始，也可以带上已有的 HTML 游戏或获准改作的像素模型。朋友点开链接，就能在手机或电脑上玩。
+**Retro Game Creator 是通用游戏创作助手。** 从点子开始设计和试玩，也可以带上现有游戏或获准改作的像素模型。新作和已有游戏都能[同时适配电脑、手机和 BitBoy 掌机](skills/bitendo-retro-game-creator/references/adaptation.md)。可以全程在本地完成，想分享时再准备封面、作品页和 Bitendo 投稿包。
 
 <h2 align="center">每一个脑洞，插卡就能玩</h2>
 
@@ -158,7 +158,7 @@ https://github.com/Bitendo-Games/bitendo-retro-game-creator/tree/main/skills/bit
   <a href="INSTALL.md">Install in Codex</a> &nbsp;·&nbsp; <a href="docs/games.md">Game notes</a> &nbsp;·&nbsp; <a href="https://bitendo.online/?lang=en">Play on Bitendo</a>
 </p>
 
-**Bitendo is a game console in your browser.** Retro Game Creator is a Codex skill that turns an idea, an HTML game or a pixel model you have permission to remix into a cartridge. Send friends a link and they can play on a phone or computer.
+**Retro Game Creator helps you design, build and playtest games.** Start with an idea, an existing game or a pixel model you have permission to remix. [Adapt new and existing games for desktop, mobile Web and BitBoy](skills/bitendo-retro-game-creator/references/adaptation.md). Work locally and prepare covers, a showcase and a Bitendo upload when you want to share.
 
 <h2 align="center">Every great idea is a cartridge away</h2>
 

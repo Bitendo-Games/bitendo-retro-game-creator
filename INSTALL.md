@@ -46,7 +46,7 @@ Open the game and try a short press and a long one. Can you reach the next roof?
 
 **The skill is missing.** Check for an extra repository folder in the path. `SKILL.md` and `scripts/` should be siblings. Restart Codex and type `$bitendo-retro-game-creator` in a new chat.
 
-**Already have a game?** Open the project and ask Codex to play the original before mapping [BitBoy controls](skills/bitendo-retro-game-creator/references/bitboy.md) in a copy. Specify which controls and save behavior to preserve.
+**Already have a game?** Open the project and describe how it plays today. For example, “My game only works on a phone in portrait mode. Keep touch controls, add desktop keyboard and mouse support, and adapt it for BitBoy.” Codex can [test all three modes](skills/bitendo-retro-game-creator/references/adaptation.md) on a local copy. For a new game, expect a concrete adaptation proposal once the controls settle.
 
 **Where are the examples?** [Making seven games](docs/games.md) pairs screenshots and design decisions with replay checks. The original projects maintain their game source and playable files.
 

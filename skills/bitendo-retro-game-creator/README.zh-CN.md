@@ -16,7 +16,7 @@
   <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/INSTALL.zh-CN.md">安装到 Codex</a> &nbsp;·&nbsp; <a href="https://github.com/Bitendo-Games/bitendo-retro-game-creator/blob/main/README.md#zh-cn">完整图文介绍</a> &nbsp;·&nbsp; <a href="https://bitendo.online/?lang=zh">去 Bitendo 玩</a>
 </p>
 
-这是 Retro Game Creator 的完整安装目录。用 Codex 把小游戏、互动展品或像素模型做成 Bitendo 卡带，在本地试玩并准备双语封面。
+**Retro Game Creator 是通用游戏创作助手。** 从点子开始设计和试玩，也可以带上现有游戏或获准改作的像素模型。新作和已有游戏都能[同时适配电脑、手机和 BitBoy 掌机](references/adaptation.md)。可以全程在本地完成，想分享时再准备封面、作品页和 Bitendo 投稿包。
 
 **Bitendo MCP 上传已可用。** 连接后，你可以让 Codex [上传新作或新版](references/port.md#bitendo-mcp-上传)，通过私密链接试玩，登录认领后再确认发布。
 

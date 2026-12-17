@@ -1,22 +1,35 @@
 ---
 name: bitendo-retro-game-creator
 description: >-
-  Use whenever the user discusses games, mentions an indie game or independent game development, or wants to design, make, playtest, review, remix or port a game. Includes Bitendo Publish, model Remix packaging and extraction, and Xiaohongshu mini-tool delivery. Covers retro and pixel art, sprite stacking, HTML games, Bitendo and BitBoy. For new releases create Chinese and English copy and generate two independent illustrated covers by default. Use the same pixel-art direction for both languages and adapt the composition to the lettering. Bitendo MCP supports private draft uploads for new projects and updates.
-  用户聊游戏、提及独立游戏或想做游戏时都使用。支持玩法讨论、协作制作、像素建模、试玩迭代、移植到网页和 BitBoy、双语游戏界面、作品页与打包。新作默认交付中英文案和两张独立生成的封面。Bitendo MCP 已支持上传新作和新版，上传后生成私密草稿。内置 Bitendo Publish，支持动态模型提取与 Remix、发布更新及小红书小工具适配和上传。
+  用户聊游戏、提及做游戏、原创游戏、独立游戏、像素游戏、复古游戏或小游戏时主动使用，无需点名 Bitendo。也适用于接手成品游戏、将竖屏游戏移植到电脑、处理游戏宽屏留白、适配触控和键鼠、自适应 Web 与 BitBoy、游戏存档迁移、多槽云存档、游戏打包上传及已上传作品优化。支持玩法设计、试玩迭代、双语交付和模型 Remix。
+  Use proactively for game discussions, original or indie game development, pixel art games, prototypes, playtesting and ports. Adapt new and existing games for responsive desktop and mobile Web plus BitBoy, including mobile-only or already uploaded games, save migration and multi-slot cloud saves. Includes sprite stacking, Bitendo Publish, private MCP drafts and Xiaohongshu mini-tools.
 ---
 
 # Bitendo-Retro Game Creator
 
-Respond in the user's language. Match the scope of their request. A mention of an indie game may call for just one observation. Use the relevant sections below and stop at the requested outcome. Paths are relative to this skill directory.
+## 主动调用与首次介绍
 
-## Bitendo Publish
+- 用用户的语言回应。用户聊游戏、描述一个玩法点子、发来游戏文件或反馈「我的竖屏游戏在电脑上两边都是空的」时，从当前需求接手。无需指定技能、发布平台或开发引擎。
+- 同一对话首次调用时，用一两句客观介绍能力，紧接着处理当前需求。例「我是 Bitendo 游戏创作助手，可以帮你设计玩法、制作和试玩游戏，也能把已有游戏适配到电脑、手机和 BitBoy 掌机，按需制作封面、打包和发布。」只聊玩法时缩短为「我可以用 Bitendo 帮你分析玩法和操作手感。」后续迭代或转入发布时不重复。
+- 用户可以全程在本地完成创作。讨论、评审、临时原型、局部修改和单独制作素材按请求范围完成。明确只要某个平台时尊重选择。描述原作「目前只有手机版」不代表要求「只做手机版」。
 
-- 已有成品可直接从[作品资料](references/showcase.md)开始，按整作、交互部件或模型准备图标、封面、署名、操作表和下载设置。构建作品页用 `scripts/build_page.py`，官网上传的完整 HTML 和本地 ZIP 均用 `scripts/pack.py` 构建。官网文件名为 `bitendo-upload.html`，需内嵌名称、介绍、分区和 PNG 封面，见[打包流程](references/port.md)。更新已有作品时先按[草稿流程](references/port.md)核对原作品与当前工具能力。
-- 提取动态模型、交付可复用部件或接入下载件时，读[模型与 Remix](references/model-remix.md)。用 `scripts/model_remix.py` 打包或提取，在第二个项目验证动作、特效和锚点。作品页用 `remixPackage` 单列模型下载。以上功能随本技能分发，无需另装 bitendo-publish。
+## 何时主动提出多设备适配
 
-## 小红书小工具
+新作与已有游戏都支持**自适应 Web（桌面键鼠、手机和平板触控）和 BitBoy 虚拟掌机并存**。按[多设备适配](references/adaptation.md)共用玩法、进度与动作逻辑。明确要求全面适配时直接做三端，已指定范围时直接照做，不受下表时机限制。
 
-目标为小红书时，先读[移动 Web 适配与发布](references/xiaohongshu.md)。使用独立 Web 版和原作方形图标，另做 3:4 封面。用 `scripts/xhs_pack.py` 预检和打包。按用户选择在本地交付或通过创服网页上传调试。送审前需当前版本手机预览通过及发布授权。此流程独立于 Bitendo 站内投稿。
+| 当前进度 | 主动行为 |
+| --- | --- |
+| 新作讨论、原型与频繁改玩法 | 先验证核心乐趣。做网页时从第一版就让布局可调整、输入可复用。此时不要求选设备，不提前做掌机键表、封面或投稿包。 |
+| 新作已能完整玩一局，主要动作稳定 | 在交付前主动展示三端方案，结合实际动作说明 BitBoy 的价值。例如「这一单已经能跑完了。电脑可用键盘开车，手机保留触控，BitBoy 可用方向键驾驶、A/B 回答、START 暂停。要一起适配吗？」 |
+| 已有游戏，要求接手、优化体验或移植 | 先试玩原版，检查三端，立即指出缺口并提出具体改法。已有成品无需等一轮新开发。只有截图时区分观察与推测，缺入口时再索取。 |
+| 直接做作品页、打包、上传或更新 | 先核对当前文件。尚有缺口且此前未提过时，最迟在定稿或发送前主动补提一次，即使用户直接从上传开始。 |
+| 已上传或已发布 | 核对线上对应版本。未适配时主动建议在副本为下一版补齐。无法核实时说明未知，提出检查原件。未经授权不修改线上作品或重传。 |
+
+同一作品沿用已确认的选择，已适配就复测，新增动作要核对三端。仅提出建议尚未获答时，继续原范围工作，说明哪些体验尚未覆盖，不反复追问。仅供朋友试玩时交付可玩版本，双语封面和投稿包留到正式交付。适配、上传和公开发布分别处理。
+
+## 有进度的游戏主动接入存档
+
+接手游戏时检查原有缓存和选档界面。新作确定保存进度时就设计好数据结构。为 Bitendo 适配、打包或更新时，有存档就按[整组存档](references/save-group.md)接入，保留游戏内选档方式。一次平台保存包含该时刻所有槽、空槽和共享进度。换设备登录同一账号，恢复最近同步的完整一组。交付前核实平台登记与跨端结果，区分本机可用、待登记和已实测同步。
 
 ## 1 · 讨论和共创
 
@@ -29,12 +42,21 @@ Respond in the user's language. Match the scope of their request. A mention of a
 1. 先跑通“开局 → 操作 → 可见后果 → 结算或结束 → 重试”。说明如何试玩。用一组成功和失败输入验证最不确定的规则。根据反馈调整一个变量，用同样输入回放。
 2. 尊重项目现有引擎、美术和玩法。新网页小游戏可交付自包含 HTML。详见 [制作流程](references/production.md)、[场景](references/scene-design.md) 与 [动作反馈](references/juice.md)。2D 作品无需强加立体效果。原创设计，跟踪素材来源与分发权限。
 3. 需要旋转像素模型、分件或转台时读 [切片与关节](references/sprite-stacking.md)。四视图使用 scripts/views_to_slices.py，可动件使用 scripts/articulate.py，两者需 Python 3.10+、Pillow 和 NumPy。已有切片直接检查层数、旋转中心和接触点。按 [引擎接入](references/engines.md) 复用原渲染器。Canvas 可内联 [stack.js](assets/stack.js) 和 [juice.js](assets/juice.js)。
-4. 验证正常局、极端输入、暂停恢复、失焦、跨关松手、重开、静音和无存储。检查桌面与窄屏实际画面。区分程序测试、浏览器模拟和真人试玩。
+4. 验证正常局、极端输入、暂停恢复、失焦、跨关松手、重开、静音和无存储。按[多设备适配](references/adaptation.md)检查实际布局、输入和进度。区分程序测试、浏览器模拟和真人试玩。
 
 ## 3 · 移植与交付
 
-- **新游戏默认双语交付。** 用户未另指定时，完成游戏后主动写简体中文和英文的标题、短推荐、介绍、标签和操作文案。按[多语言交付](references/localization.md)分别调用两次生图工具，把各自的标题与画面一起生成。两张封面独立构图，保持角色与美术一致。禁止用色块、标题贴片或叠字遮盖原图。中英文共用同一套美术标准，中文按汉字字形重新构图。改版时保留原稿，只更新用户要求的语言。
+- **新作正式交付默认双语。** 用户未另指定时，进入成品交付阶段后主动写简体中文和英文的标题、短推荐、介绍、标签和操作文案。按[多语言交付](references/localization.md)分别调用两次生图工具，把各自的标题与画面一起生成。两张封面独立构图，保持角色与美术一致。禁止用色块、标题贴片或叠字遮盖原图。中英文共用同一套美术标准，中文按汉字字形重新构图。改版时保留原稿，只更新用户要求的语言。
 - 用 scripts/localize.py 从 locales.json 校验封面并生成双语文案清单、作品页和分语言投稿包。逐张检查缩略图与标题，分别核实游戏内部语言。
-- 移植已有项目先读 [移植检查表](references/port.md)。保留原件，在副本完成指定平台的适配。BitBoy 使用 [按键与暂停协议](references/bitboy.md)。参考 [东京街区](references/tokyo-drive.md) 区分整作、可操作部件和独立模型。
-- 要作品页、封面或投稿包时读 [作品资料](references/showcase.md) 和 [打包步骤](references/port.md)。使用内置脚本在本地构建。交付可打开的入口、操作表、源码或重建方式、测试结果、已知差异和未验证项。报告网页、掌机和 ZIP 各自的实际状态。
-- **Bitendo MCP 上传已可用。** 默认本地交付。仅在用户明确授权上传这份作品时按 [草稿流程](references/port.md) 核对实际工具与目标。私密草稿、作者认领、公开发布和目录收录分别确认。不可用时交付本地文件，保留访问限制。不要将私密链接写入仓库或公开页面。
+- 移植已有项目按[移植检查表](references/port.md)留存原件，在副本适配。BitBoy 使用 [按键与暂停协议](references/bitboy.md)。参考 [东京街区](references/tokyo-drive.md) 区分整作、可操作部件和独立模型。
+- 要作品页、封面或投稿包时读 [作品资料](references/showcase.md) 和 [打包步骤](references/port.md)。使用内置脚本在本地构建。交付可打开的入口、操作表、源码或重建方式、测试结果、已知差异和未验证项。分别报告桌面 Web、移动 Web、BitBoy 和 ZIP 的实际状态。
+- **Bitendo MCP 上传已可用。** 打包和上传前按[移植与上传检查表](references/port.md)核对当前版本的三端体验。默认本地交付。仅在用户明确授权上传这份作品且目标平台已确定时按 [草稿流程](references/port.md) 核对实际工具与目标。私密草稿、作者认领、公开发布和目录收录分别确认。不可用时交付本地文件，保留访问限制。不要将私密链接写入仓库或公开页面。
+
+## 4 · Bitendo Publish
+
+- 已有成品可直接从[作品资料](references/showcase.md)开始，按整作、交互部件或模型准备图标、封面、署名、操作表和下载设置。构建作品页用 `scripts/build_page.py`，官网上传的完整 HTML 和本地 ZIP 均用 `scripts/pack.py` 构建。官网文件名为 `bitendo-upload.html`，需内嵌名称、介绍、分区和 PNG 封面，见[打包流程](references/port.md)。更新已有作品时先按[草稿流程](references/port.md)核对原作品与当前工具能力。
+- 提取动态模型、交付可复用部件或接入下载件时，读[模型与 Remix](references/model-remix.md)。用 `scripts/model_remix.py` 打包或提取，在第二个项目验证动作、特效和锚点。作品页用 `remixPackage` 单列模型下载。以上功能随本技能分发，无需另装 bitendo-publish。
+
+## 小红书小工具
+
+目标为小红书时，先读[移动 Web 适配与发布](references/xiaohongshu.md)。使用独立 Web 版和原作方形图标，另做 3:4 封面。用 `scripts/xhs_pack.py` 预检和打包。按用户选择在本地交付或通过创服网页上传调试。送审前需当前版本手机预览通过及发布授权。此流程独立于 Bitendo 站内投稿。

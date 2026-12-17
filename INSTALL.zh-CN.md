@@ -46,7 +46,7 @@ https://github.com/Bitendo-Games/bitendo-retro-game-creator/tree/main/skills/bit
 
 **找不到 Skill？** 检查是否多套了一层仓库目录，确认 `SKILL.md` 与 `scripts/` 同级。重启后在新对话中输入 `$bitendo-retro-game-creator`。
 
-**已经有游戏了？** 打开项目目录，让 Codex 先试玩原版，再在副本里适配 [BitBoy 按键](skills/bitendo-retro-game-creator/references/bitboy.md)。指定要保留的操作和存档行为。
+**已经有游戏了？** 打开项目目录，直接说「这款游戏目前只能手机竖屏玩，保留触控，补上电脑键鼠和 BitBoy」。Codex 会先试玩，再在副本里[分别适配并验证](skills/bitendo-retro-game-creator/references/adaptation.md)。从零创作时，等主要操作稳定后再主动提出适配方案。
 
 **哪里能看到完整例子？** [七款游戏制作手记](docs/games.zh-CN.md)包含实机截图、设计取舍和复测方法。各游戏的源码与可玩文件由原项目维护。
 
